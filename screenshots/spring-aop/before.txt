@@ -1,8 +1,0 @@
-﻿Classe du bean : com.sun.proxy.$Proxy18
-Proxy Spring : true
-Proxy JDK : true
-From LoggingAspect Before
-Business Process
-Business Computing
-Resultat compute : 40.0
-

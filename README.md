@@ -5,6 +5,7 @@ Réalisé par : Wahiba MOUSSAOUI
 
 La programmation orientée aspect (AOP) complète la programmation orientée objet en séparant les préoccupations transversales du code métier. Ce TP reproduit progressivement les démonstrations du professeur : découverte d’AspectJ, application bancaire console, puis journalisation et autorisations avec Spring AOP.
 
+Le rapport présente uniquement les **11 captures essentielles des tests dans le terminal intégré d’IntelliJ IDEA** : 4 pour AspectJ, 4 pour la banque et 3 pour Spring AOP. Toutes sont utilisées ci-dessous et conservées dans `screenshots/`.
 
 ## 2. Environnement technique
 
@@ -31,31 +32,25 @@ La propriété Maven `demo` sélectionne une seule étape dans `src/examples`. L
 
 **Test : configuration et tissage à la compilation.** Le build réussit et `ajc` annonce les advices appliqués à `main`.
 
-![Configuration Maven et messages réels de tissage](screenshots/aspectj-demo/configuration-maven.png)
-
 ### Première application sans aspect
 
 **Test : `sans-aspect`.** `test.Application.main(String[] args)` affiche uniquement `Message from main Application`.
 
-![Application sans aspect](screenshots/aspectj-demo/sans-aspect.png)
+![Test sans aspect dans le terminal IntelliJ : seul le message de main apparaît](screenshots/aspectj-demo/intellij-sans-aspect.png)
 
 ### Syntaxe native : FirstAspect
 
 `FirstAspect.aj` définit le pointcut `pc1` et les advices `before` et `after`. L’expression `execution(* test.*.main(..))` sélectionne l’exécution de `main` dans les classes du package `test` : `*` représente un type ou un nom quelconque et `..` une liste quelconque de paramètres.
 
-![Code source réel de FirstAspect et Application](screenshots/aspectj-demo/code-before-after.png)
-
 **Test : `natif-before-after`.** L’ordre obtenu est bien `Before`, message de `main`, puis `After`.
 
-![Before et After natifs](screenshots/aspectj-demo/natif-before-after.png)
+![Test AspectJ dans IntelliJ : Before, message de main, puis After](screenshots/aspectj-demo/intellij-natif-before-after.png)
 
 **Test : `natif-sans-proceed`.** L’advice `around` affiche ses deux messages mais le corps de `main` n’est pas exécuté.
 
-![Around natif sans proceed](screenshots/aspectj-demo/natif-sans-proceed.png)
+![Test Around sans proceed dans IntelliJ : le corps de main n’est pas exécuté](screenshots/aspectj-demo/intellij-natif-sans-proceed.png)
 
 **Test : `natif-around`.** L’appel explicite à `proceed()` rétablit l’exécution de `main` entre les deux traitements.
-
-![Around natif avec proceed](screenshots/aspectj-demo/natif-around.png)
 
 ### Syntaxe Java : SecondAspect
 
@@ -63,23 +58,17 @@ La propriété Maven `demo` sélectionne une seule étape dans `src/examples`. L
 
 **Test : `annotations-before-after`.** Les deux messages entourent celui de `main`.
 
-![Before et After par annotations](screenshots/aspectj-demo/annotations-before-after.png)
-
 **Test : `annotations-sans-proceed`.** Le message de l’application disparaît ; seuls les traitements de l’aspect sont exécutés.
-
-![Annotations sans proceed](screenshots/aspectj-demo/annotations-sans-proceed.png)
 
 **Test : `annotations-around`.** L’advice appelle `proceed()` et l’application s’exécute normalement.
 
-![Around par annotations](screenshots/aspectj-demo/annotations-around.png)
+![Test Around par annotations dans IntelliJ : proceed exécute main entre les deux traitements](screenshots/aspectj-demo/intellij-annotations-around.png)
 
 ### Vérification du tissage statique
 
 **Test : inspection avec `javap -c -p`.** Le bytecode de `Application` contient `SecondAspect.aspectOf` et les méthodes synthétiques `main_aroundBody...`, absentes du source initial. Le compilateur AspectJ a donc enrichi le fichier `.class` ; aucun agent Java ni plugin IntelliJ n’est nécessaire à son exécution.
 
-![Bytecode réellement tissé](screenshots/aspectj-demo/tissage-javap.png)
-
-La [sortie complète de javap](screenshots/aspectj-demo/tissage-javap.txt) est conservée. Le tissage est dit statique ici parce qu’il intervient pendant la compilation, avant le lancement de la JVM.
+Le tissage est dit statique ici parce qu’il intervient pendant la compilation, avant le lancement de la JVM. La commande `javap` permettant de reproduire cette vérification figure dans les instructions d’exécution.
 
 ## 4. Partie 2 — Application bancaire avec AspectJ
 
@@ -96,7 +85,7 @@ Les décimales se saisissent avec un point. Un seul `Scanner` est partagé avec 
 
 **Test : création, versement, retrait normal puis retrait excessif.** Pour le compte 1, le solde évolue de `9000` à `10000` après un versement de `1000`, puis à `8000` après un retrait de `2000`. Un retrait de `20000` produit ensuite `-12000` : le défaut pédagogique est bien présent.
 
-![Compte et solde négatif sans aspects](screenshots/aspectj-banque/01-sans-aspects.png)
+![Test bancaire sans aspects dans IntelliJ : le retrait excessif produit un solde négatif](screenshots/aspectj-banque/intellij-sans-aspects.png)
 
 ### LoggingAspect
 
@@ -104,21 +93,17 @@ Le pointcut `execution(* metier.MetierBanqueImpl.*(..))` cible les méthodes de 
 
 **Test : journalisation Before/After.** Les noms des quatre opérations et leurs durées sont présents ; les opérations bancaires continuent à fonctionner.
 
-![Journalisation Before et After](screenshots/aspectj-banque/02-before-after.png)
-
 La version finale utilise `@Around`, des instants locaux `t1` et `t2`, puis retourne le résultat de `proceed()` pour ne pas perdre le `Compte` retourné par `consulter`. Elle récupère aussi les arguments, la cible et l’emplacement source du point de jonction.
 
 **Test : journalisation Around et durées.** Les signatures et les durées réellement mesurées sont enregistrées. Une durée de `0 ms` est normale pour ces traitements très courts ; aucun délai artificiel n’a été ajouté.
 
-![Journalisation Around et durées réelles](screenshots/aspectj-banque/02-logging.png)
+![Test LoggingAspect dans IntelliJ : signatures, arguments et durées réelles des opérations](screenshots/aspectj-banque/intellij-logging.png)
 
 Le seul système utilisé est `java.util.logging` : `Logger`, `FileHandler("log.xml")` et `XMLFormatter`. Par défaut, `setUseParentHandlers(false)` désactive la console comme dans la vidéo. L’option de démonstration `-Dbanque.log.console=true` permet de revoir les messages dans le terminal.
 
 **Test : fichier XML et constructeur.** Le XML produit est complet et analysable. L’initialisation de `MetierBanqueImpl` est journalisée par un pointcut `initialization(metier.MetierBanqueImpl.new(..))` avec deux advices `@Before` et `@After` : ce point de jonction n’accepte pas `Around`.
 
-![Fichier XML réellement produit et initialisation du constructeur](screenshots/aspectj-banque/03-journal-xml.png)
-
-Le [journal XML de cette exécution](screenshots/aspectj-banque/03-journal.xml) est conservé comme preuve. Le fichier de travail `aspectj-banque/log.xml` est exclu de Git.
+Le journal `aspectj-banque/log.xml` est produit lors de l’exécution et exclu de Git. Les copies de journaux ne sont pas conservées dans le dossier des captures.
 
 ### PatchAspect
 
@@ -132,9 +117,7 @@ if (compte.getSolde() < montant) {
 return proceedingJoinPoint.proceed();
 ```
 
-**Test : retrait autorisé, retrait refusé et conservation du solde.** Avec un solde initial de `9000`, retirer `2000` laisse `7000`. Le retrait de `20000` est refusé ; une nouvelle consultation confirme `7000`. Le code de `MetierBanqueImpl.retirer` reste inchangé.
-
-![Retrait autorisé puis refusé par PatchAspect](screenshots/aspectj-banque/04-patch-retrait.png)
+**Test repris dans la capture finale ci-dessous : retrait autorisé, retrait refusé et conservation du solde.** Le solde initial de `9000` passe à `10000` après un versement de `1000`, puis à `8000` après un retrait de `2000`. Le retrait de `20000` est refusé ; une nouvelle consultation confirme `8000`. Le code de `MetierBanqueImpl.retirer` reste inchangé.
 
 ### SecurityAspect et test final
 
@@ -142,15 +125,13 @@ return proceedingJoinPoint.proceed();
 
 **Test : identifiants incorrects.** `Access denied` est affiché et le démarrage bancaire n’a pas lieu.
 
-![Authentification bancaire refusée](screenshots/aspectj-banque/05-authentification-refusee-execution.png)
+![Test SecurityAspect dans IntelliJ : les identifiants incorrects bloquent le démarrage bancaire](screenshots/aspectj-banque/intellij-authentification-refusee.png)
 
-**Test final : authentification correcte et trois aspects actifs.** Après authentification, le versement et le retrait normal fonctionnent. Le retrait excessif est refusé et le solde reste à `8000`. Les appels et leurs durées figurent dans le [journal final](screenshots/aspectj-banque/07-journal-final-execution.xml).
+**Test final : authentification correcte et trois aspects actifs.** Après authentification, le versement et le retrait normal fonctionnent. Le retrait excessif est refusé et le solde reste à `8000`. Les appels et leurs durées sont enregistrés dans le journal XML généré à l’exécution.
 
-![Test bancaire final avec les trois aspects](screenshots/aspectj-banque/06-test-final-execution.png)
+![Test bancaire final dans IntelliJ : authentification réussie, retrait refusé et solde conservé à 8000](screenshots/aspectj-banque/intellij-test-final.png)
 
 **Test : remplacement d’`execution` par `call` sur `start`.** Le profil Maven `appel` reproduit aussi cette variation réellement exécutée dans la vidéo : l’authentification et les opérations restent correctes.
-
-![Interception de l’appel de start](screenshots/aspectj-banque/06-test-final-appel.png)
 
 `execution` tisse à l’intérieur de la méthode exécutée ; `call` tisse au site d’appel. Pour un appel, `getThis()` désigne l’appelant et `getTarget()` le destinataire : les deux ne sont pas interchangeables. Le lancement de `main` par la JVM n’est pas un site d’appel Java de notre projet à tisser. Spring AOP, contrairement à AspectJ, ne prend pas en charge `call` ni `initialization`.
 
@@ -164,21 +145,13 @@ return proceedingJoinPoint.proceed();
 
 La transcription ne donne pas clairement la valeur numérique du calcul. Le calcul minimal retenu est `5 * 8`, soit `40.0`, sans ajouter de fonctionnalité.
 
-![Configuration Spring Framework, sans Spring Boot](screenshots/spring-aop/configuration-maven.png)
-
 **Test initial : process et compute sans aspect.** Les deux messages métier apparaissent, `compute` retourne `40.0` et le bean est directement un `MetierImpl`, sans proxy.
-
-![Spring sans aspect](screenshots/spring-aop/initial.png)
 
 ### Journalisation Spring
 
 **Test : premier Before.** Un aspect `@Aspect` et `@Component` intercepte `process`. Spring retourne désormais un proxy JDK ; `From LoggingAspect Before` précède le message métier.
 
-![Premier Before Spring et proxy](screenshots/spring-aop/before.png)
-
 **Test : Around sur les méthodes du service.** Le pointcut `execution(* ma.enset.service..*.*(..))` cible `process` et `compute`. L’aspect mesure la durée avec `ProceedingJoinPoint`, récupère le résultat et le retourne : `compute` conserve bien son `double` de valeur `40.0`.
-
-![Around Spring sur process et compute](screenshots/spring-aop/around.png)
 
 ### Annotation personnalisée @Log
 
@@ -186,7 +159,7 @@ La transcription ne donne pas clairement la valeur numérique du calcul. Le calc
 
 **Test : méthode annotée et méthode non annotée.** Seule `process`, annotée `@Log`, est journalisée. `compute`, non annotée, s’exécute et retourne toujours `40.0`, sans messages de journalisation.
 
-![Journalisation sélective par Log](screenshots/spring-aop/annotation.png)
+La capture finale avec ADMIN, plus bas, montre cette journalisation sélective et le résultat de `compute`.
 
 ### SecurityContext, SecuredByAspect et AuthorizationAspect
 
@@ -214,33 +187,27 @@ Chaque scénario ci-dessous exécute réellement `ma.enset.Application.main` dan
 
 **Test : utilisateur inconnu et mot de passe incorrect.** Les deux tentatives produisent `Access denied`, sans appel métier.
 
-![Échecs d’authentification Spring](screenshots/spring-aop/authentification-refusee.png)
+![Test d’authentification Spring dans IntelliJ : utilisateur inconnu et mot de passe incorrect refusés](screenshots/spring-aop/intellij-authentification-refusee.png)
 
 **Test : utilisateur valide avec le rôle USER.** L’authentification réussit et `process` s’exécute. `compute`, réservée à ADMIN, est refusée avant son traitement métier.
 
-![USER autorisé pour process et refusé pour compute](screenshots/spring-aop/roles-user.png)
+![Test du rôle USER dans IntelliJ : process autorisée, compute refusée](screenshots/spring-aop/intellij-roles-user.png)
 
 **Test : variation du cours, deux méthodes réservées à ADMIN.** En attribuant temporairement uniquement ADMIN aux deux annotations, l’utilisateur authentifié avec USER ne peut exécuter aucune des deux méthodes. Les règles finales sont ensuite rétablies et retestées.
 
-![Aucun rôle exigé ne correspond à USER](screenshots/spring-aop/roles-user-admin-seulement.png)
-
 **Test : utilisateur valide avec ADMIN et vérification du proxy.** Les deux opérations sont autorisées, la journalisation de `process` fonctionne et `compute` retourne `40.0`. `AopUtils.isAopProxy` et `Proxy.isProxyClass` retournent `true` : il s’agit ici d’un proxy JDK, et non d’un proxy CGLIB.
 
-![ADMIN autorisé, proxy et résultat final](screenshots/spring-aop/final.png)
+![Test du rôle ADMIN dans IntelliJ : deux opérations autorisées, proxy JDK et résultat 40.0](screenshots/spring-aop/intellij-roles-admin.png)
 
 **Test : aucun rôle attribué.** L’authentification reste correcte mais les deux méthodes sont refusées. Aucun de leurs messages métier n’est affiché.
 
-![Utilisateur authentifié sans rôle autorisé](screenshots/spring-aop/roles-sans-role.png)
-
 **Test : USER et ADMIN simultanément.** Les deux opérations sont autorisées ; `compute` conserve son résultat après passage dans l’aspect d’autorisation.
 
-![Utilisateur avec les deux rôles](screenshots/spring-aop/roles-user-admin.png)
-
-L’[inspection javap de MetierImpl](screenshots/spring-aop/javap-sans-tissage-statique.txt) ne contient ni `aspectOf` ni méthodes `ajc$` : le comportement AOP provient du proxy créé à l’exécution, pas d’un enrichissement statique du métier. Aucun proxy n’a été implémenté manuellement.
+L’inspection de `MetierImpl` avec `javap -c -p` ne contient ni `aspectOf` ni méthodes `ajc$` : le comportement AOP provient du proxy créé à l’exécution, pas d’un enrichissement statique du métier. Aucun proxy n’a été implémenté manuellement.
 
 ### Conservation des étapes Spring
 
-L’historique a été regroupé en huit commits. Les étapes Spring sont réparties entre les trois révisions suivantes ; le code courant contient les règles finales. Les captures des variantes intermédiaires proviennent également d’exécutions réelles, relancées à partir de leurs sources historiques avant le regroupement.
+L’historique a été regroupé en huit commits. Les étapes Spring sont réparties entre les trois révisions suivantes ; le code courant contient les règles finales. Les variantes intermédiaires ont également été testées, mais seules les captures essentielles d’authentification et d’autorisation sont conservées dans ce rapport.
 
 | Étapes regroupées | Commit |
 |---|---|
@@ -248,7 +215,7 @@ L’historique a été regroupé en huit commits. Les étapes Spring sont répar
 | Around sur le service, puis annotation Log sélective | `4283813` |
 | Authentification, essais des rôles et règles finales | `4dd2297` |
 
-Un commit regroupé conserve l’état final de ses étapes, pas chacune de leurs versions intermédiaires. La variante où les deux méthodes exigent ADMIN est illustrée par sa capture ; les annotations du code courant restent USER/ADMIN pour `process` et ADMIN pour `compute`.
+Un commit regroupé conserve l’état final de ses étapes, pas chacune de leurs versions intermédiaires. Les annotations du code courant restent USER/ADMIN pour `process` et ADMIN pour `compute`.
 
 ## 6. Comparaison AspectJ et Spring AOP
 
@@ -341,39 +308,6 @@ cd ..
 
 Sans arguments, le `main` utilise `root/1234` avec ADMIN. Les arguments font seulement varier les essais du cours ; `sans-role` représente un tableau de rôles vide. Les rôles fournis au `main` sont une simulation pédagogique, pas une attribution sécurisée des droits.
 
-### Relancer les tests dans IntelliJ
-
-Ouvrir la racine `enset-aop` dans IntelliJ IDEA, puis ouvrir **View → Tool Windows → Terminal** (`Alt+F12`). Préparer Java et Maven dans ce terminal avec les commandes ci-dessus, puis exécuter les commandes de chaque projet. Les profils AspectJ permettent de rejouer les différentes étapes sans modifier les sources.
-
-Pour le test bancaire final, saisir successivement : `root`, `1234`, `1`, `9000`, `V`, `1000`, `R`, `2000`, `R`, `20000`, `C`, puis `Q`. Le retrait excessif doit être refusé et le solde doit rester à `8000`. Pour Spring, les commandes des six scénarios d’authentification et de rôles figurent dans la section précédente.
-
-Il s’agit de tests des véritables méthodes `main`, pas d’une suite JUnit. Les scripts de capture et les transcriptions vidéo ont été retirés de la version finale ; les commandes nécessaires pour relancer les applications restent documentées ici.
-
-Les PNG ont été refaits le **6 décembre 2026** par capture réelle du bureau Windows avec `CopyFromScreen`, pendant les exécutions dans le **terminal intégré d’IntelliJ IDEA**, avec le projet visible. Les fichiers `.txt` voisins conservent les sorties complètes ; les XML sont des copies des journaux produits. Certaines captures montrent des extraits réels pour garder les résultats lisibles, notamment en omettant les menus bancaires répétitifs. Les captures de sources et de configuration affichent les véritables fichiers. Aucune image ni sortie de résultat n’a été générée artificiellement.
-
-### Vérification Git
-
-Les trois commandes finales `mvn clean package` ont retourné `BUILD SUCCESS` : [AspectJ découverte](screenshots/aspectj-demo/verification-finale.txt), [banque](screenshots/aspectj-banque/verification-finale.txt) et [Spring AOP](screenshots/spring-aop/verification-finale.txt). `javap -verbose` confirme la version majeure `52` des classes produites, correspondant à la cible Java 8. Les scénarios ont été relancés dans le terminal IntelliJ ; les chemins des images et les trois journaux XML conservés ont également été contrôlés.
-
-![Vérification finale dans le terminal intégré IntelliJ](screenshots/verification-intellij.png)
-
-```powershell
-git log --oneline
-git status --short
-```
-
-Les huit commits sont datés du **4 décembre 2026**, avec les dates d’auteur et de commit identiques et des intervalles de **15 à 20 minutes**. Ces horaires Git ont été réorganisés à la demande ; ils ne mesurent pas le temps de travail ni la date des nouvelles captures IntelliJ.
-
-| N° | Heure UTC | Écart | Contenu |
-|---|---|---|---|
-| 1 | 17:54:33 | — | Initialisation et exemples AspectJ |
-| 2 | 18:11:33 | 17 min | Banque console sans aspects |
-| 3 | 18:29:33 | 18 min | Journalisation AspectJ et XML |
-| 4 | 18:45:33 | 16 min | Correctif des retraits et sécurité bancaire |
-| 5 | 19:05:33 | 20 min | Configuration Spring et Before |
-| 6 | 19:20:33 | 15 min | Around Spring et annotation Log |
-| 7 | 19:39:33 | 19 min | Authentification et rôles Spring |
-| 8 | 19:55:33 | 16 min | Captures IntelliJ, rapport et nettoyage |
 
 
 ## 8. Conclusion
