@@ -1,0 +1,18 @@
+﻿Demarrage de l'application
+Donner le code du compte :
+Donner le solde initial :
+Compte{code=1, solde=9000.0}
+Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
+Montant de l'operation :
+Compte{code=1, solde=10000.0}
+Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
+Montant de l'operation :
+Compte{code=1, solde=8000.0}
+Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
+Montant de l'operation :
+Compte{code=1, solde=-12000.0}
+Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
+Compte{code=1, solde=-12000.0}
+Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
+Fin de l'application
+
