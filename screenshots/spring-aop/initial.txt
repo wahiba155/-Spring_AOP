@@ -1,0 +1,7 @@
+﻿Classe du bean : ma.enset.service.MetierImpl
+Proxy Spring : false
+Proxy JDK : false
+Business Process
+Business Computing
+Resultat compute : 40.0
+
