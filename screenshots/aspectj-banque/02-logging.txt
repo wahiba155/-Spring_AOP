@@ -1,53 +1,53 @@
 ﻿Demarrage de l'application
 Donner le code du compte :
 Donner le solde initial :
+déc. 06, 2026 8:45:52 PM aspects.LoggingAspect avantInitialisation
+INFO: Avant initialisation : metier.MetierBanqueImpl()
+déc. 06, 2026 8:45:52 PM aspects.LoggingAspect apresInitialisation
+INFO: Apres initialisation : metier.MetierBanqueImpl()
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
+INFO: Avant l'execution de void metier.MetierBanqueImpl.addCompte(Compte) ; arguments=[Compte{code=1, solde=9000.0}] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:10
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
+INFO: Apres l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
+INFO: Duree d'execution de void metier.MetierBanqueImpl.addCompte(Compte) : 0 ms
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
 Compte{code=1, solde=9000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Montant de l'operation :
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl verser_aroundBody5$advice
+INFO: Avant l'execution de void metier.MetierBanqueImpl.verser(Long, double) ; arguments=[1, 1000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:20
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl verser_aroundBody5$advice
+INFO: Apres l'execution de void metier.MetierBanqueImpl.verser(Long, double)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl verser_aroundBody5$advice
+INFO: Duree d'execution de void metier.MetierBanqueImpl.verser(Long, double) : 0 ms
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
 Compte{code=1, solde=10000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Montant de l'operation :
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
+INFO: Avant l'execution de void metier.MetierBanqueImpl.retirer(Long, double) ; arguments=[1, 2000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:26
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
+INFO: Apres l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
+INFO: Duree d'execution de void metier.MetierBanqueImpl.retirer(Long, double) : 0 ms
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:52 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
+INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
 Compte{code=1, solde=8000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Fin de l'application
-déc. 04, 2026 7:17:48 PM aspects.LoggingAspect avantInitialisation
-INFO: Avant initialisation : metier.MetierBanqueImpl()
-déc. 04, 2026 7:17:48 PM aspects.LoggingAspect apresInitialisation
-INFO: Apres initialisation : metier.MetierBanqueImpl()
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
-INFO: Avant l'execution de void metier.MetierBanqueImpl.addCompte(Compte) ; arguments=[Compte{code=1, solde=9000.0}] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:10
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
-INFO: Apres l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl addCompte_aroundBody1$advice
-INFO: Duree d'execution de void metier.MetierBanqueImpl.addCompte(Compte) : 0 ms
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl verser_aroundBody5$advice
-INFO: Avant l'execution de void metier.MetierBanqueImpl.verser(Long, double) ; arguments=[1, 1000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:20
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl verser_aroundBody5$advice
-INFO: Apres l'execution de void metier.MetierBanqueImpl.verser(Long, double)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl verser_aroundBody5$advice
-INFO: Duree d'execution de void metier.MetierBanqueImpl.verser(Long, double) : 0 ms
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
-INFO: Avant l'execution de void metier.MetierBanqueImpl.retirer(Long, double) ; arguments=[1, 2000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:26
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
-INFO: Apres l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl retirer_aroundBody7$advice
-INFO: Duree d'execution de void metier.MetierBanqueImpl.retirer(Long, double) : 0 ms
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:48 PM metier.MetierBanqueImpl consulter_aroundBody3$advice
-INFO: Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms
 

@@ -6,17 +6,16 @@
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
 [INFO] --- clean:3.2.0:clean (default-clean) @ spring-aop ---
-[INFO] Deleting C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target
 [INFO] 
 [INFO] --- resources:3.3.1:resources (default-resources) @ spring-aop ---
-[INFO] skip non existing resourceDirectory C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\src\main\resources
+[INFO] skip non existing resourceDirectory C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\src\main\resources
 [INFO] 
 [INFO] --- compiler:3.8.1:compile (default-compile) @ spring-aop ---
 [INFO] Changes detected - recompiling the module!
-[INFO] Compiling 8 source files to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\classes
+[INFO] Compiling 8 source files to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\classes
 [INFO] 
 [INFO] --- resources:3.3.1:testResources (default-testResources) @ spring-aop ---
-[INFO] skip non existing resourceDirectory C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\src\test\resources
+[INFO] skip non existing resourceDirectory C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\src\test\resources
 [INFO] 
 [INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ spring-aop ---
 [INFO] No sources to compile
@@ -25,21 +24,21 @@
 [INFO] No tests to run.
 [INFO] 
 [INFO] --- jar:3.4.1:jar (default-jar) @ spring-aop ---
-[INFO] Building jar: C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\spring-aop-1.0-SNAPSHOT.jar
+[INFO] Building jar: C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\spring-aop-1.0-SNAPSHOT.jar
 [INFO] 
 [INFO] --- dependency:3.6.1:copy-dependencies (default) @ spring-aop ---
-[INFO] Copying spring-core-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-core-5.3.8.jar
-[INFO] Copying spring-jcl-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-jcl-5.3.8.jar
-[INFO] Copying spring-context-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-context-5.3.8.jar
-[INFO] Copying spring-expression-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-expression-5.3.8.jar
-[INFO] Copying spring-beans-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-beans-5.3.8.jar
-[INFO] Copying spring-aop-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-aop-5.3.8.jar
-[INFO] Copying spring-aspects-5.3.8.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\spring-aspects-5.3.8.jar
-[INFO] Copying aspectjrt-1.9.6.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\aspectjrt-1.9.6.jar
-[INFO] Copying aspectjweaver-1.9.6.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\spring-aop\target\dependency\aspectjweaver-1.9.6.jar
+[INFO] Copying spring-core-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-core-5.3.8.jar
+[INFO] Copying spring-jcl-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-jcl-5.3.8.jar
+[INFO] Copying spring-context-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-context-5.3.8.jar
+[INFO] Copying spring-expression-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-expression-5.3.8.jar
+[INFO] Copying spring-beans-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-beans-5.3.8.jar
+[INFO] Copying spring-aop-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-aop-5.3.8.jar
+[INFO] Copying spring-aspects-5.3.8.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\spring-aspects-5.3.8.jar
+[INFO] Copying aspectjrt-1.9.6.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\aspectjrt-1.9.6.jar
+[INFO] Copying aspectjweaver-1.9.6.jar to C:\Users\mouss\AppData\Local\Temp\opencode\enset-aop-20261206-161645\etapes\admin-seulement\spring-aop\target\dependency\aspectjweaver-1.9.6.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.257 s
-[INFO] Finished at: 2026-12-04T19:27:56+01:00
+[INFO] Total time:  4.771 s
+[INFO] Finished at: 2026-12-06T20:47:19+01:00
 [INFO] ------------------------------------------------------------------------

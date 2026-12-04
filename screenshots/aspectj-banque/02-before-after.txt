@@ -1,49 +1,49 @@
 ﻿Demarrage de l'application
 Donner le code du compte :
 Donner le solde initial :
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
 Compte{code=1, solde=9000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Montant de l'operation :
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de void metier.MetierBanqueImpl.verser(Long, double)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de void metier.MetierBanqueImpl.verser(Long, double)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
 Compte{code=1, solde=10000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Montant de l'operation :
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect avant
+INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
+déc. 06, 2026 8:45:41 PM aspects.LoggingAspect apres
+INFO: Duree d'execution : 0 ms
 Compte{code=1, solde=8000.0}
 Type operation (V: versement, R: retrait, C: consulter, Q: quitter) :
 Fin de l'application
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de void metier.MetierBanqueImpl.addCompte(Compte)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de void metier.MetierBanqueImpl.verser(Long, double)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de void metier.MetierBanqueImpl.verser(Long, double)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de void metier.MetierBanqueImpl.retirer(Long, double)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect avant
-INFO: Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)
-déc. 04, 2026 7:17:40 PM aspects.LoggingAspect apres
-INFO: Duree d'execution : 0 ms
 
