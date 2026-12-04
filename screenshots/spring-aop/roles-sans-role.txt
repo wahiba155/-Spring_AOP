@@ -1,0 +1,7 @@
+﻿Authentification reussie : root ; roles=[]
+Classe du bean : com.sun.proxy.$Proxy21
+Proxy Spring : true
+Proxy JDK : true
+Vous n'etes pas autorise a acceder a void ma.enset.service.IMetier.process()
+Vous n'etes pas autorise a acceder a double ma.enset.service.IMetier.compute()
+
