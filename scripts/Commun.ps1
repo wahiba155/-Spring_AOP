@@ -28,7 +28,7 @@ function Executer-Java($Projet, $Classe, $Arguments = @(), $Entree = '', $Option
     $info = New-Object System.Diagnostics.ProcessStartInfo
     $info.FileName = Join-Path $env:JAVA_HOME 'bin/java.exe'
     $info.WorkingDirectory = Join-Path $script:Racine $Projet
-    $info.Arguments = (@('-Dfile.encoding=UTF-8') + $Options + @('-cp', '"target/classes;target/dependency/*"', $Classe) + $Arguments) -join ' '
+    $info.Arguments = (@('-Dfile.encoding=UTF-8', '-Dsun.stdout.encoding=UTF-8', '-Dsun.stderr.encoding=UTF-8') + $Options + @('-cp', '"target/classes;target/dependency/*"', $Classe) + $Arguments) -join ' '
     $info.UseShellExecute = $false
     $info.RedirectStandardInput = $true
     $info.RedirectStandardOutput = $true

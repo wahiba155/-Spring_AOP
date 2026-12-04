@@ -6,6 +6,7 @@
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
 [INFO] --- clean:3.2.0:clean (default-clean) @ aspectj-banque ---
+[INFO] Deleting C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-banque\target
 [INFO] 
 [INFO] --- resources:3.3.1:resources (default-resources) @ aspectj-banque ---
 [INFO] skip non existing resourceDirectory C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-banque\src\main\resources
@@ -33,6 +34,6 @@
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.186 s
-[INFO] Finished at: 2026-12-04T19:10:17+01:00
+[INFO] Total time:  4.211 s
+[INFO] Finished at: 2026-12-04T19:13:17+01:00
 [INFO] ------------------------------------------------------------------------
