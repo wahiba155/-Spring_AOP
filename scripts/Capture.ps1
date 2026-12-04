@@ -25,6 +25,9 @@ if ($console -ne [IntPtr]::Zero) {
     $null = [ConsoleNative]::SetWindowPos($console, [IntPtr](-1), 0, 0, $bounds.Width, $bounds.Height, 0x0040)
     $host.UI.RawUI.WindowTitle = 'TP AOP - executions reelles'
     $null = [ConsoleNative]::ShowWindow($console, 3)
+    $taille = $host.UI.RawUI.BufferSize
+    $taille.Width = $host.UI.RawUI.WindowSize.Width
+    $host.UI.RawUI.BufferSize = $taille
 }
 
 function Capturer($Projet, $Nom) {

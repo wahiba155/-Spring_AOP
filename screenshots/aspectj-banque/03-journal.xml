@@ -2,9 +2,9 @@
 <!DOCTYPE log SYSTEM "logger.dtd">
 <log>
 <record>
-  <date>2026-12-04T18:13:32.429414300Z</date>
-  <millis>1796408012429</millis>
-  <nanos>414300</nanos>
+  <date>2026-12-04T18:17:48.144905Z</date>
+  <millis>1796408268144</millis>
+  <nanos>905000</nanos>
   <sequence>0</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -14,9 +14,9 @@
   <message>Avant initialisation : metier.MetierBanqueImpl()</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.468440500Z</date>
-  <millis>1796408012468</millis>
-  <nanos>440500</nanos>
+  <date>2026-12-04T18:17:48.174566900Z</date>
+  <millis>1796408268174</millis>
+  <nanos>566900</nanos>
   <sequence>1</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -26,9 +26,9 @@
   <message>Apres initialisation : metier.MetierBanqueImpl()</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.469210700Z</date>
-  <millis>1796408012469</millis>
-  <nanos>210700</nanos>
+  <date>2026-12-04T18:17:48.190346300Z</date>
+  <millis>1796408268190</millis>
+  <nanos>346300</nanos>
   <sequence>2</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -38,9 +38,9 @@
   <message>Avant l'execution de void metier.MetierBanqueImpl.addCompte(Compte) ; arguments=[Compte{code=1, solde=9000.0}] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:10</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.469210700Z</date>
-  <millis>1796408012469</millis>
-  <nanos>210700</nanos>
+  <date>2026-12-04T18:17:48.190346300Z</date>
+  <millis>1796408268190</millis>
+  <nanos>346300</nanos>
   <sequence>3</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -50,9 +50,9 @@
   <message>Apres l'execution de void metier.MetierBanqueImpl.addCompte(Compte)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.471475300Z</date>
-  <millis>1796408012471</millis>
-  <nanos>475300</nanos>
+  <date>2026-12-04T18:17:48.190346300Z</date>
+  <millis>1796408268190</millis>
+  <nanos>346300</nanos>
   <sequence>4</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -62,9 +62,9 @@
   <message>Duree d'execution de void metier.MetierBanqueImpl.addCompte(Compte) : 0 ms</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.471475300Z</date>
-  <millis>1796408012471</millis>
-  <nanos>475300</nanos>
+  <date>2026-12-04T18:17:48.190346300Z</date>
+  <millis>1796408268190</millis>
+  <nanos>346300</nanos>
   <sequence>5</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -74,9 +74,9 @@
   <message>Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.471475300Z</date>
-  <millis>1796408012471</millis>
-  <nanos>475300</nanos>
+  <date>2026-12-04T18:17:48.193103100Z</date>
+  <millis>1796408268193</millis>
+  <nanos>103100</nanos>
   <sequence>6</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -86,9 +86,9 @@
   <message>Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.471475300Z</date>
-  <millis>1796408012471</millis>
-  <nanos>475300</nanos>
+  <date>2026-12-04T18:17:48.193103100Z</date>
+  <millis>1796408268193</millis>
+  <nanos>103100</nanos>
   <sequence>7</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -98,9 +98,9 @@
   <message>Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.195113Z</date>
+  <millis>1796408268195</millis>
+  <nanos>113000</nanos>
   <sequence>8</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -110,9 +110,9 @@
   <message>Avant l'execution de void metier.MetierBanqueImpl.verser(Long, double) ; arguments=[1, 1000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:20</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.195113Z</date>
+  <millis>1796408268195</millis>
+  <nanos>113000</nanos>
   <sequence>9</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -122,9 +122,9 @@
   <message>Apres l'execution de void metier.MetierBanqueImpl.verser(Long, double)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.195113Z</date>
+  <millis>1796408268195</millis>
+  <nanos>113000</nanos>
   <sequence>10</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -134,9 +134,9 @@
   <message>Duree d'execution de void metier.MetierBanqueImpl.verser(Long, double) : 0 ms</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.195113Z</date>
+  <millis>1796408268195</millis>
+  <nanos>113000</nanos>
   <sequence>11</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -146,9 +146,9 @@
   <message>Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.197120400Z</date>
+  <millis>1796408268197</millis>
+  <nanos>120400</nanos>
   <sequence>12</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -158,9 +158,9 @@
   <message>Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.473482Z</date>
-  <millis>1796408012473</millis>
-  <nanos>482000</nanos>
+  <date>2026-12-04T18:17:48.197120400Z</date>
+  <millis>1796408268197</millis>
+  <nanos>120400</nanos>
   <sequence>13</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -170,9 +170,9 @@
   <message>Duree d'execution de Compte metier.MetierBanqueImpl.consulter(Long) : 0 ms</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.477694300Z</date>
-  <millis>1796408012477</millis>
-  <nanos>694300</nanos>
+  <date>2026-12-04T18:17:48.197120400Z</date>
+  <millis>1796408268197</millis>
+  <nanos>120400</nanos>
   <sequence>14</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -182,9 +182,9 @@
   <message>Avant l'execution de void metier.MetierBanqueImpl.retirer(Long, double) ; arguments=[1, 2000.0] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:26</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.477694300Z</date>
-  <millis>1796408012477</millis>
-  <nanos>694300</nanos>
+  <date>2026-12-04T18:17:48.198674900Z</date>
+  <millis>1796408268198</millis>
+  <nanos>674900</nanos>
   <sequence>15</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -194,9 +194,9 @@
   <message>Apres l'execution de void metier.MetierBanqueImpl.retirer(Long, double)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.477694300Z</date>
-  <millis>1796408012477</millis>
-  <nanos>694300</nanos>
+  <date>2026-12-04T18:17:48.198674900Z</date>
+  <millis>1796408268198</millis>
+  <nanos>674900</nanos>
   <sequence>16</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -206,9 +206,9 @@
   <message>Duree d'execution de void metier.MetierBanqueImpl.retirer(Long, double) : 0 ms</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.477694300Z</date>
-  <millis>1796408012477</millis>
-  <nanos>694300</nanos>
+  <date>2026-12-04T18:17:48.198674900Z</date>
+  <millis>1796408268198</millis>
+  <nanos>674900</nanos>
   <sequence>17</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -218,9 +218,9 @@
   <message>Avant l'execution de Compte metier.MetierBanqueImpl.consulter(Long) ; arguments=[1] ; cible=metier.MetierBanqueImpl ; source=MetierBanqueImpl.java:15</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.477694300Z</date>
-  <millis>1796408012477</millis>
-  <nanos>694300</nanos>
+  <date>2026-12-04T18:17:48.198674900Z</date>
+  <millis>1796408268198</millis>
+  <nanos>674900</nanos>
   <sequence>18</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
@@ -230,9 +230,9 @@
   <message>Apres l'execution de Compte metier.MetierBanqueImpl.consulter(Long)</message>
 </record>
 <record>
-  <date>2026-12-04T18:13:32.479489400Z</date>
-  <millis>1796408012479</millis>
-  <nanos>489400</nanos>
+  <date>2026-12-04T18:17:48.198674900Z</date>
+  <millis>1796408268198</millis>
+  <nanos>674900</nanos>
   <sequence>19</sequence>
   <logger>aspects.LoggingAspect</logger>
   <level>INFO</level>
