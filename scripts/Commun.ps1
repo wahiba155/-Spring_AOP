@@ -26,9 +26,12 @@ function Compiler($Projet, $Options = @(), $Preuve = 'compilation.txt') {
 function Executer-Java($Projet, $Classe, $Arguments = @(), $Entree = '', $Options = @()) {
     # ProcessStartInfo conserve stdout/stderr reels, y compris les erreurs attendues.
     $info = New-Object System.Diagnostics.ProcessStartInfo
-    $info.FileName = Join-Path $env:JAVA_HOME 'bin/java.exe'
+    $java = Join-Path $env:JAVA_HOME 'bin/java.exe'
+    $info.FileName = $env:ComSpec
     $info.WorkingDirectory = Join-Path $script:Racine $Projet
-    $info.Arguments = (@('-Dfile.encoding=UTF-8', '-Dsun.stdout.encoding=UTF-8', '-Dsun.stderr.encoding=UTF-8') + $Options + @('-cp', '"target/classes;target/dependency/*"', $Classe) + $Arguments) -join ' '
+    $argumentsJava = (@('-Dfile.encoding=UTF-8', '-Dsun.stdout.encoding=UTF-8', '-Dsun.stderr.encoding=UTF-8') + $Options + @('-cp', '"target/classes;target/dependency/*"', $Classe) + $Arguments) -join ' '
+    # Fusion native des deux flux avant lecture : ordre reel des messages conserve.
+    $info.Arguments = '/d /s /c ""' + $java + '" ' + $argumentsJava + ' 2>&1"'
     $info.UseShellExecute = $false
     $info.RedirectStandardInput = $true
     $info.RedirectStandardOutput = $true
