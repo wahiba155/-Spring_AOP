@@ -1,0 +1,700 @@
+0:044 secondesalors comme je disais donc le voilà donc ce qui concerne donc aspect j donc on a on a vu l'essentiel
+0:1313 secondescomment créer un un aspect de journalisation comment créer un aspect qui s'occupe de la partie le patch
+0:2020 secondesrappelez-vous donc de de la fonction métier qu'il faudrait corriger et après également l'aspect j de en fait l'aspect
+0:2727 secondesde de de sécurité de d'authentification alors pour compléter cette partie là donc il reste la partie donc il faut
+0:3434 secondeségalement voir un tisseur d'aspect dynamique et qui est spring op alors spring op il nous intéresse beaucoup
+0:4141 secondesdans dans notre cursus de on va académique et aussi professionnel pourquoi parce que spring donc il est il
+0:5050 secondesfait partie intégrante de Spring Framework et que vous l'utilisez déjà et en même
+0:5757 secondestemps donc il faut le compr prendre il faut le maîtriser parce qu'il va vous permettre de bien structurer votreos le code de vos applications basé sur spring
+1:071 minute et 7 secondesd'une manière générale donc on va dire que le juste pour rappeler que en fait le la
+1:151 minute et 15 secondesprogrammation orienté aspect il est venu donc pour compléter la la programmation orientée objet donc c'est pas une alternative mais c'est
+1:231 minute et 23 secondespour compléter la programmation orienté objet et donc en offrant une façon de de de repenser ou bien de structurer on va
+1:311 minute et 31 secondesdire le le les applications le code de l'application donc les les aspects permett de faire de rendre votre projet
+1:411 minute et 41 secondesmodularisé avec la la la la séparation des préoccupations transversal qui relève généralement des aspects
+1:481 minute et 48 secondestechniques de l'application des préoccupations fonctionnelles qui qui relève du métier alors l'un des des composants
+1:581 minute et 58 secondesclés de du du framework spring c'est-à-dire le framework tout le corps de de Spring il est basé sur spring op donc c'est-à-dire il est basé sur la
+2:062 minutes et 6 secondesl'approche orientée à SP alors en fait spring op donc vient pour compléter Spring IoC
+2:152 minutes et 15 secondesc'est-à-dire parce qu'en fait vous savez le Spring lui il s'appuie sur l'inversion de contrôle mais pour faire l'inversion de contrôle et ben tout
+2:222 minutes et 22 secondessimplement le principe l'inversion de contrôle il faut juste rappeler c'est que permettre au développeur de se concentrer sur le code métier alors que c'est le fr qui va s'occuper de des
+2:312 minutes et 31 secondesaspects techniques ben tout simplement pour pouvoir mettre en œuvre l'inversion de contrôle donc euh donc euh spring
+2:382 minutes et 38 secondesutilise spring AOP euh l'approche de de Spring AOP euh diffère relativement par rapport aux autres framework de orienté
+2:472 minutes et 47 secondesaspect euh comme aspect j euh d'abord parce que aspect j lui donc c'est un disur d'aspect statique que qui
+2:552 minutes et 55 secondesintervient euh au moment de la compilation c'est-à-dire quand vous compilez l'application aspect g c'est là il va faire le tissage il va injecter le
+3:033 minutes et 3 secondesby code dans votre application ça on a vu la dernière fois euh alors que en fait spring lui il est basé sur des aspects on va dire des aspects
+3:113 minutes et 11 secondesdynamiques c'est unort d'aspect dynamique qui lui va plutôt donc préférer utiliser donc des proxy
+3:183 minutes et 18 secondesdynamiques euh qui vont euh venir s'intercaler entre l'application et les fonctionnalités métiers de de de votre
+3:253 minutes et 25 secondesapplication euh pour pouvoir donc réaliser donc les différents technique donc ça c'est globalement c'est c'est le le on va dire le le principe de base de
+3:343 minutes et 34 secondesSpring AOP parce que euh spring AOP fait partie des aspects euh on va dire des des histoir d'aspect
+3:453 minutes et 45 secondesdynamique alors je pense qu'il va falloir que je change de connexion parce que vous m'entendez
+3:543 minutes et 54 secondesoui oui oui Mons oui bah c'est parfait donc euh moi c'est parfait ok ça marche
+4:014 minutes et 1 secondealors donc al mais pourquoi c'est bon c'est
+4:114 minutes et 11 secondesbon bien alors donc comme je disais donc spring spring intègre de manière
+4:184 minutes et 18 secondestransparente donc spring AOP si vous voulez spring il intègre d'abord d'une manière transparente spring op et bien
+4:254 minutes et 25 secondessûr l'inversion de contrôle avec aspect j c'est-à-dire qu'en fait aspect j euh il fait partie de de de l'écosystème
+4:344 minutes et 34 secondesspring op euh donc ça c'est ce que nous allons voir même si vous vous ne l'utilisez pas directement mais il est utilisé indirectement euh à travers bien
+4:434 minutes et 43 secondessûr quelques fonctionnalités qui peuvent être exploiter alors donc voilà alors pour
+4:504 minutes et 50 secondespouvoir utiliser donc spring op donc le principe de base c'est quoi c'est que spring op utilise le par défaut des
+4:594 minutes et 59 secondesproxy dynamique alors c'est des proxy dynamiques soit en utilisant donc des proxy GDK classiques donc c'està-dire
+5:075 minutes et 7 secondesstandard des proxy Java donc nous avons déjà vu le pattern proxy il est là donc en principe vous avez votre application
+5:155 minutes et 15 secondesdans quand vous travaillez avec Spring votre application elle est liée toujours à des interfaces par exemple vous déclarez donc une interface émité dans laquelle vous avez des méthodes et après
+5:245 minutes et 24 secondesvous créez une implémentation de de de votre interface dans laquelle vous redéfinissez donc les méthodes fonction et après par la suite à un moment donné
+5:325 minutes et 32 secondesdans votre application vous injectez des objets de type l'interface c'està-dire vous connaissez pas les implémentations mais plutôt vous connaissez les
+5:395 minutes et 39 secondesinterfaces donc toute le principe de l'injection en fait tout le principe de l'injection des dépendances et est bien
+5:465 minutes et 46 secondesbasé sur ce principe là alors ce qui fait que quand vous injectez un objet de type l'interface et ben tout simplement
+5:535 minutes et 53 secondesspring et il va créer des on va dire des proxy alors un proxy si vous rappelez donc c'est une cl classe qui implémente
+6:006 minutesla même interface que l'implémentation standard mais en même temps il y a une composition c'est-à-dire c'est que classpect c'est lui donc l'application
+6:086 minutes et 8 secondesquand ilelle appelle une opération de de l'interface euh donc c'est l'aspect en fait que que qui va intercepter l'appel
+6:166 minutes et 16 secondeset après c'est l'aspect qui va s'occuper de de faire appel à la méthode de c'est-à-dire de de l'opération de
+6:236 minutes et 23 secondesl'implémentation euh qui contient le code métier de de de l'application alors ce qui fait que on va se retrouver dans
+6:306 minutes et 30 secondesce sens-l c'est que souvent donc dans le conttainur de Spring EOC vous avez l'application qui va interagir avec des
+6:396 minutes et 39 secondesdes méthodes fonctionnelles qui sont qui sont généralement implémenté dans des classes de de la couche service ou bien de la couche métier mais à chaque fois que vous
+6:486 minutes et 48 secondesinvoquez ces opérations là il y a des aspects il y a des proxis qui vont s'intercaler entre le l'appel et et
+6:566 minutes et 56 secondesc'est-à-dire entre l'application et le l'opération les opérations fonctionnelles et qui vont se charger
+7:037 minutes et 3 secondesdonc de d'effectuer des opérations euh donc techniques comme par exemple la gestion des transactions comme par exemple la sécurité la journalisation la
+7:127 minutes et 12 secondescréation d'un cash et cetera donc globalement ça c'est quelque chose qui monter d'une manière dynamique alors ça on sait déjà le faire d'une manière
+7:197 minutes et 19 secondesstatique euh donc ça c'est ce que nous avons vu la dernière fois euh donc l'application généralement quand il fait
+7:267 minutes et 26 secondesappel à à l'opération par exemple process et ben tout simplement le l'opération process que vous appelez elle est intercepté par le proxy
+7:347 minutes et 34 secondesl'aspect et bien sûr donc l'aspect va profiter de donc de faire de un traitement avant euh donc avant par exemple de faire appel à l'opération
+7:427 minutes et 42 secondesdonc donc on peut exécuter donc des des codes advice notamment before et ensuite
+7:497 minutes et 49 secondeson fait appel à l'opération métier qui va retourner un résultat et après après on peut faire d'autres choses euh donc
+7:567 minutes et 56 secondesnotamment avec le code advice after donc tout ça on a déjà vu qu'on peut utiliser donc des codes advices notamment de type
+8:058 minutes et 5 secondessoit before soit after soit roundound et il y en a d'autres donc ça c'est pratiquement on est toujours dans la même logique alors sauf que pour le en
+8:148 minutes et 14 secondesfait le on va dire la génération de proxy dynamique parce que ça c'est des proxis qui vont être générés à la volée quand vous démarrez l'application spring
+8:218 minutes et 21 secondesil génère ces proxy là donc pour les générer donc il peut utiliser les les on va dire les proxy dynamiques GDK
+8:288 minutes et 28 secondesclassique euh donc euh ce qui permet euh à à à n'importe quelle interface et dans ce cas-là euh il faut il faudrait
+8:368 minutes et 36 secondesutiliser des interface h c'est-à-dire il faut passer par des interfaces parce que s'il y a pas d'interface donc il peut pas monter donc le le le le proxy euh
+8:458 minutes et 45 secondesdonc quand vous utilisez des interfaces donc forcément euh donc euh spring il peut générer des proxy dynamiques qui implémentent la même interface euh donc
+8:538 minutes et 53 secondesce qui fait que il va utiliser donc de on va dire des proxy dynamiques GDK standard ce qui permet euh à n'importe quelle interface ou un ensemble euh
+9:029 minutes et 2 secondesd'interfaces d'être mandaté et mais également parfois si vous ne créez pas de classe parce que la question qui se pose c'est que quand je crée des classes sans passer par des interfaces plutôt et
+9:119 minutes et 11 secondeset comment spring va va faire pour créer ses proxies bien tout simplement euh spring a euh va également utiliser une librairie qui est assez connue qui
+9:199 minutes et 19 secondess'appelle CG lib qui est utilisé euh dans tout pratiquement les les framework euh et qui permet donc de on va dire de
+9:269 minutes et 26 secondesde générer à la volée le le byite code et qui permet égal donc de créer des proxy euh dynamiques donc c'est-à-dire vous avez il y a deux façons de générer
+9:349 minutes et 34 secondesles proxis donc soit des proxy Java standard euh quand vous généralement vous passez via des interfaces euh mais
+9:419 minutes et 41 secondeségalement donc il utilise donc des proxy CG libre donc qui qui permettent de de c'est-à-dire de de qui permet également
+9:499 minutes et 49 secondeseuh de créer des proxy pour euh euh directement sur des des classes sans passer par des interfaces donc tout ça c'est c'est quelque chose qu'il fait en
+9:579 minutes et 57 secondesinter alors pour découvrir le fonctionnement de spining P donc nous avons on va
+10:0610 minutes et 6 secondesdire enfin on va essayer d'implémenter un exemple d'application alors l'exemple d'application que nous allons
+10:1310 minutes et 13 secondesimplémenter c'est une application qui qui offre deux fonctionnalités mi basique donc d'abord il y a une opération
+10:2110 minutes et 21 secondesprocess permettant d'effectuer un traitement quelconque c'est c'est une opération de type void qui ne retourne rien et après il y a une opération
+10:2910 minutes et 29 secondespermettant de retourner un résultat quelconque c'est-à-dire qui fait un petit calcul et qui retourne un résultat et pour donc cette couche métier nous
+10:3710 minutes et 37 secondesallons définir donc une interface et métier dans laquelle on va déclarer les deux opérations c'est-à-dire process et
+10:4410 minutes et 44 secondescompute et après euh nous allons donc ça c'est c'est c'est de
+10:5110 minutes et 51 secondesc'est c'est l'interface d'abord dans laquelle on va déclarer ces deux opérations et ensuite donc nous allons
+10:5810 minutes et 58 secondesnous allons définir donc quelques aspects alors on va s'intéresser donc à deux aspects particuliers donc il a l'aspect de journalisation comme la
+11:0511 minutes et 5 secondesdernière fois sauf que cette fois-ci on va essayer donc de de faire la la journalisation en introduisant donc des
+11:1311 minutes et 13 secondesannotations qu'on va créer et après il y a un aspect pour sécuriser l'application avec une authentification on va dire basique
+11:2111 minutes et 21 secondesbasée sur des rôles alors ça veut dire que si la dernière fois on a vu comment gérer créer un aspect qui qui va
+11:2911 minutes et 29 secondess'intercaler pour sécuriser le on va dire l'accès à l'application avec un système d'authentification alors cette
+11:3511 minutes et 35 secondesfois-ci donc on va plutôt euh voir comment alors cette fois-ci on va voir
+11:4311 minutes et 43 secondesplutôt comment faire ça comment gérer les autorisations c'est-à-dire on va introduire la notion de rôle autrement dit donc nous allons créer une
+11:5111 minutes et 51 secondesannotation qu'on va appeler secured by aspect et cette fois-ci avec quelques attributs
+12:0012 minutesc'est-à-dire la méthode qu'on voudrait sécuriser donc on va tout simplement
+12:0712 minutes et 7 secondesutiliser laannotation secured by aspect avec en spécifiant les rôles par exemple admin user ça veut dire que il y a que les un utilisateur authentifié avec ses
+12:1612 minutes et 16 secondesrô qui a le droit de d'effectuer telle opération donc voilà donc ça c'est ce que nous allons Esser donc de de faire alors pour travailler avec Spring op
+12:2412 minutes et 24 secondesdonc vous avez besoin donc de d'abord d'un certain nombre de dépendances dans votre projet donc il y a d'abord spring C c'est normal donc je vais utiliser la
+12:3312 minutes et 33 secondesversion 5 il y a spring context il y a spring beans alors ça c'est pratiquement ça c'est ce que nous avons déjà utilisé
+12:4012 minutes et 40 secondesrappelez-vous donc c'est ce qu'on utilise souvent dans Spring donc pour pour l'inversion de contrôle si vous voulez faire l'injection des dépendances
+12:4912 minutes et 49 secondeset l'inversion de contrôle donc ça c'est les les les trois modules qu'il faut intégrer et après si vous voulez ajouter donc spring donc vous avez le module
+12:5612 minutes et 56 secondesspring également il y a spring aspect alors ça c'est les dépendances qu'on va essayer donc d'intégrer
+13:0413 minutes et 4 secondesd'abord alors que je vais
+13:1413 minutes et 14 secondesprendre il sont là contrôle C alors je vais créer un
+13:2413 minutes et 24 secondesprojet maven alors Maven
+13:3113 minutes et 31 secondesproject alors ma.n7 par exemple ça
+13:3913 minutes et 39 secondesc'est plutôt c'est le nom du projet donc
+13:5213 minutes et 52 secondesspring3 à la groupe ID donc c'est ma.n7 et donc
+14:0114 minutes et 1 secondeartefact3 voilà next finish simple projet
+14:1014 minutes et 10 secondesmen voilà alors la première des choses donc comme je disais donc c'est le c'est les dépendances qu'il faudrait intégrer
+14:1814 minutes et 18 secondesalors deppenden contrôle V alors c'est plutôt donc ce que j'ai
+14:2614 minutes et 26 secondescopié donc déjà alors les dépendan qu'il faut intégrer
+14:3714 minutes et 37 secondesdonc donc Jaa Java 8il compilateur que j'utilise c'est java
+14:4414 minutes et 44 secondes8 et après donc vous avez les dépendances comme je disais donc spring spring contex
+14:5214 minutes et 52 secondesspring spring et spring aspectpect alors une fois que nous avons donc
+15:0015 minutesintégré donc les dépendances il faut juste rappeler que si vous travaillez avec untig donc il y a quand même des des plugins qui qui qui sont déjà
+15:0815 minutes et 8 secondesinstallé si vous travaillez avec la version Ultimate
+15:1315 minutes et 13 secondes[Musique]
+15:1415 minutes et 14 secondesdonc vous n'avez pas besoin de les installer parce que du moment que vous quand vous avez la possibilité de créer un spring initializer notamment donc
+15:2315 minutes et 23 secondesvous avez tous ces plugins là qui sont installés et si vous regardez vous vous cherchez les spring vous allez trouver
+15:3015 minutes et 30 secondesquand même un tas de voyez donc un tas de de plugins on va dire spring qui sont déjà qui sont qui sont installés bon
+15:4015 minutes et 40 secondesspring boot spring bash et cetera bon bon vous allez en quelque sorte
+15:4615 minutes et 46 secondeseuh donc tous c'est c'est alors donc vous avez pratiquement
+15:5815 minutes et 58 secondesles PL qui qui qui sont installés mais par contre S vousut travailler avec une version par exemple communauté et cetera donc il va
+16:0616 minutes et 6 secondesfalloir installer les les plugins en tout cas donc ici donc vous avez un assistant qui permet de de à votre
+16:1416 minutes et 14 secondesIDE c'està-dire de vous de vous donner des outils qui permettent d'inspecter facilement donc votre code donc basé sur
+16:2216 minutes et 22 secondesspring P alors ce que je vais faire donc je vais commencer d'abord par créer donc mon interface et métier la couche la couche métier alors je vais utiliser le
+16:3016 minutes et 30 secondespackage donc on va dire ma inset bon ça c'est le groupe
+16:3616 minutes et 36 secondesID métier ou bien Point Service l'interface que je vais appeler
+16:4416 minutes et 44 secondesmétier une simple interface alors pour moi donc j'ai
+16:5216 minutes et 52 secondesbesoin d'une méthode de type VO que je vais appeler process
+16:5916 minutes et 59 secondeset une méth une méthode qui n'a pas de forcément de paramètres une méthode qui permet de retourner un douable que je
+17:0717 minutes et 7 secondesvais appeler compute alors on peutjouter des paramètres si vous voulez après et après donc ça c'est l'interface métier je vais
+17:1617 minutes et 16 secondescréer une implémentation de cette interface une simple implémentation que je vais appeler métier implémentation dans le même package
+17:2917 minutes et 29 secondesalors dans cette implémentation donc voilà je vais juste afficher un message ici
+17:3417 minutes et 34 secondes[Musique]
+17:3617 minutes et 36 secondesdonc Business Process plutôt
+17:4617 minutes et 46 secondesprocess ici donc je vais faire un voilà je vais j'ai par exemple récupérer une
+17:5317 minutes et 53 secondesdonnée data je vais retourner data et en même temps j'affiche un
+18:0118 minutes et 1 secondemessage Business
+18:1218 minutes et 12 secondescomputing donc je calcule et je retourne quelque chose donc ça c'est une simple implémentation alors bien sûr donc pour pouvoir utiliser cette implémentation là
+18:2118 minutes et 21 secondesdans l'application spring ça vous le savez donc il faut que cette classe soit un composant spring donc là on peut utiliser des les annotations classiques
+18:2818 minutes et 28 secondescomp ou bien on peut utiliser comme c'est la couche service on va utiliser la notation service bon ça c'est un service qui est utilisé ou bien
+18:3718 minutes et 37 secondescomponent alors ça doit être un composant spring soit service soit component soit repository en fonction des différentes couches ça peut être un
+18:4418 minutes et 44 secondescontrôleur et cetera alors pour notre cas ici donc c'est un un composant spring c'est-à-dire c'est un service alors pour
+18:5418 minutes et 54 secondespouvoir créer donc le on va dire l'application pour pouvoir utiliser donc d'abord on va utiliser cette
+19:0119 minutes et 1 secondeimplémentation dans une application que je vais créer dans le le package alors pour respecter un peu la norme donc je
+19:0819 minutes et 8 secondesvais créer donc pour moi le package de base c'est man7 la classe s'appelle
+19:1819 minutes et 18 secondesapplication voilà donc ça veut dire que j'aurai quelque chose voilà ici donc ma.inet
+19:2719 minutes et 27 secondesapplication dans le paquet j'ai après dans ma inset service donc j'ai la couche service alors c'est dans
+19:3419 minutes et 34 secondesl'exemple là donc j'ai la méthode Main alors pour pouvoir utiliser donc le Spring bien sûr pour faire la la comme
+19:4319 minutes et 43 secondesça c'est une application ça bon on oublie souvent ça parce que d'habitude on utilise spring boot parce que là c'est une configuration qui qui se fait
+19:5219 minutes et 52 secondespar défaut vous avez une application spring boot mais en principe si vous vous êtes dans une application classique donc on va créer un objet application
+20:0120 minutes et 1 secondecontext application context ég new alors comment on est basé
+20:0920 minutes et 9 secondessur les annotations annotation config application context voilà donc on va démarrer donc le Contur de Spring
+20:1720 minutes et 17 secondesavec new annotation config application context et comme vous créez généralement donc le un
+20:2620 minutes et 26 secondesobjetationotation config application contex il faut spécif les les packages qu'il doit scanner c'est-à-dire vous demandez à Spring de scanner les classes
+20:3420 minutes et 34 secondesdonc pour donc scanner les annotations dans les différents packages alors pour cela donc vous pouvez spécifier le package alors dans notre cas le package
+20:4220 minutes et 42 secondesqu'on veut scanner on a principe il y a deux packages il y a ma
+20:4920 minutes et 49 secondesnet service bon ça c'est c'est là où il y a la couche service mais après également il y a le package qui contient
+20:5720 minutes et 57 secondesles aspects nous allons créer ma.net.aspects alors ça c'est c'est vous
+21:0521 minutes et 5 secondespouvez le laisser comme ça ou tout simplement pour ne pas faire ça ce qui n'est pas typiquement c'est pas c'est c'est pas bon sinon vous pouvez utiliser
+21:1321 minutes et 13 secondesdirectement euh ma.n7 alors automatiquement donc c'est-à-dire tous les packages tous les
+21:2121 minutes et 21 secondespackages qui descendent c'est ça c'est ce qu'on appelle vis package c'est-à-dire que tous les packages qui descendent de de de cette application descendant de de de ce package ma. ins
+21:3021 minutes et 30 secondesvont être scannés bon pour ne pas faire ça généralement ce qu'on fait plutôt donc au lieu de faire de spécifier les packages ici on peut spécifier une une
+21:3821 minutes et 38 secondesune classe de configuration dans laquelle on utilise l'annotation euh compoundent scan alors pour cela donc au lieu de créer une autre classe je vais
+21:4721 minutes et 47 secondeslui donner carrément le euh la classe Application directement application classe c'est-à-dire c'est c'est la même
+21:5521 minutes et 55 secondesla même classe que nous avons euh ici dans laquelle on va utiliser laannotation component scan alors ça c'est presque c'est comme ça que
+22:0422 minutes et 4 secondestravaille spring boot c'est comme ça que si vous regardez springot c'est à peu près c'est à peu près pareil le même système alors safici donc avec Spring
+22:1322 minutes et 13 secondesboot vous avez l'annotation spring boot application elle même qui contient déjà bon pas mal d'annotations donc qui sont
+22:2022 minutes et 20 secondesintégré parmi lesqu SC alors généralement spring boot donc ici vous
+22:2822 minutes et 28 secondespouvez utiliser donc euh base package ici on peut spécifier directement le les packages bon c'est un
+22:3722 minutes et 37 secondestableau dans lequel on peut spécifier les différentes les différents packages qu'il faut euh scanner alors comme ici
+22:4722 minutes et 47 secondesma.n7.sice euh et cetera virgule ma.n7 aspect
+23:0123 minutes et 1 secondealors ça c'est c'est donc voilà alors ça c'est c'est on peut le laisser comme ça alors le ce package là'est pas encore
+23:0823 minutes et 8 secondescréé on va le créer après on va le le scanner mais pour le moment on va s'intéresser donc c'estàd à cette couche service c'està-dire c'est comme si vous
+23:1623 minutes et 16 secondesdemandez à Spring quand tu démarres va scanner le on va dire ce package là donc après il va trouver donc que dans ce
+23:2323 minutes et 23 secondespackage il y a une classe qui utilise la notation service ici bon il va l'instant bon après si on utilise d'autres annotations il va donc il va donc les
+23:3223 minutes et 32 secondesles interpréter alors c'est ce que nous allons voir après alors une fois que vous faites ça du moment que vous avez donc le containur vous pouvez demander à
+23:4023 minutes et 40 secondesSpring donc j'ai je veux un objet métier en utilisant directement application
+23:4623 minutes et 46 secondescontext getbin donc ici ou bien vous allez faire vous utilisez laannotation awi donc que vous connaissez également
+23:5523 minutes et 55 secondessi vous êtes dans une autre dans un autre contexte alors alors ici donc je vais lui demander donne-moi un objet qui implémente cette interface alors si vous
+24:0324 minutes et 3 secondesrappelez c'est bien ça ce que nous avons fait l'année dernière au niveau du cours injection des dépendances c'est-à-dire je demande à
+24:1024 minutes et 10 secondesSpring cherche-moi dans ton contexte un objet qui implémente cette interface et après euh directement je peux appeler
+24:1624 minutes et 16 secondeseuh voilà et j'appelle métier euh point compute et je vais également afficher le
+24:2424 minutes et 24 secondesrésultat de euh de métier euh point point process VO c'est c'est un
+24:3324 minutes et 33 secondespeu l'inverse ici c'est process d'abord parce que ça c'est une méthode de void ici donc j'ai ici compute
+24:4224 minutes et 42 secondesvoilà alors ça c'est une simple application spring classique donc
+24:4924 minutes et 49 secondesvoilà alors bien sûr si vous êtes dans un projet spring spring boot vous avez déjà en quelque sorte le vous avez déjà
+24:5824 minutes et 58 secondesen quelque sorte l'application qui est générée à peu près de de cette manière-là alors quand vous travaillez donc vous regardez bien que ici euh vous
+25:0625 minutes et 6 secondesdémarrer le conteneur Spring spring il va euh scanner le le package il va instancier donc les les classes et quand
+25:1325 minutes et 13 secondesvous lui demandez de de vous donner un bin de type imitille vous l' donner donc vous appelez la méthode ça marche vous appelez donc la méthode compute
+25:2125 minutes et 21 secondeségalement ça marche pas il y a pas de souci alors pour le moment il y a pas de proxy il y a pas de il y a pas d'aspect alors la la la preuve Si si vous
+25:2925 minutes et 29 secondescherchez à afficher ici le la classe si vous vous vous affichez ici par exemple le vous voulez afficher la classe de de
+25:3725 minutes et 37 secondescet objet là métier vous pouvez utiliser donc systemme.métiergetclassg name ou bien
+25:4625 minutes et 46 secondesget simple name get name par exemple alors ici donc vous remarque
+25:5825 minutes et 58 secondesvous vous allez euh regardez ici donc vous allez
+26:0726 minutes et 7 secondesavoir alors vous voyez bien que ici il s'agit bien l'objet et les de types métier implémentation ça veut dire que pour le moment ici nous n'avons pas
+26:1526 minutes et 15 secondesencore de de de proxy nous avons nous sommes dans cette situation là euh ici nous avons l'interface nous avons
+26:2326 minutes et 23 secondesl'implémentation et quand vous demandez à Spring de de d'injecter de vous donner un objet de type simplement il vous donne l'objet de de
+26:3026 minutes et 30 secondescette classe alors maintenant ce qu'on va faire c'est que nous allons créer les aspects sur spring alors pour créer donc des aspects
+26:3926 minutes et 39 secondeson va créer d'abord aspect de journalisation donc on va le mettre dans un package
+26:4826 minutes et 48 secondesici crer une classe pour crer on va créer une classe qu'on va appeler l
+26:5526 minutes et 55 secondesaspect pour la journalisation on va le mettre dans le package aspect
+27:0627 minutes et 6 secondesok alors d'abord donc un aspect dans Spring op c'est une classe dans laquelle vous pouvez créer d'abord qui utilise la
+27:1427 minutes et 14 secondesnotation aspect alors aspect vous remarquez bien que la notation aspect là on a
+27:2127 minutes et 21 secondesréutiliser la même annotation de aspect j donc c'est on est toujours dans la même c'est presque spring si vous voulez
+27:2927 minutes et 29 secondesil a gardé les annotations de aspect j parce que là il est intégré implicitement mais avec donc
+27:3727 minutes et 37 secondesc'est-à-dire il a ajouté de ses propres annotations et cetera donc ce qui lui a donné quelque chose d'assez d'assez complet c'est-à-dire bon il a un petit
+27:4527 minutes et 45 secondespeu on va dire complété ce qui est déjà fourni dans Spring op il l'a fait d'autres manièr mais en même temps euh
+27:5227 minutes et 52 secondesspring op c'est-à-dire il n'interprète c'est-à-dire il il ne supp pororte pas on va dire tous les tout ce qui est
+27:5927 minutes et 59 secondesdéfini dans aspect j mais on va dire l'essentiel de de ce qui est important pour les applications
+28:0728 minutes et 7 secondesd'entreprise alors dans un aspect pour créer donc euh plutôt un code advice vous pouvez directement créer un code
+28:1528 minutes et 15 secondesadvice directement ici que je vais appeler par exemple
+28:2328 minutes et 23 secondeslog et vous utilisez donc le voilà les plutôt donc vous utilisez Laan notation soit after comme la même chose vous
+28:3228 minutes et 32 secondesvoyez after c'est aspect j soit before soit round soit d'autres que je vais vous montrer alors ici donc je vais
+28:3928 minutes et 39 secondesutiliser before c'est-à-dire avant l'exécution et vous utilisez un point 4 alors le point 4 la même chose donc vous
+28:4628 minutes et 46 secondespouvez le définir séparément sinon vous pouvez directement ici écrire voilà before execution alors je vous rappelle que
+28:5528 minutes et 55 secondesspring security ne supporte pas le c'est-à-dire col c'est-à-dire on utilise c'est-à-dire c'est au moment de
+29:0229 minutes et 2 secondesl'exécution de quelle méthode alors pouvez directement spécifier public la signature de la méthode void euh par
+29:1029 minutes et 10 secondesexemple process he ça vous pouvez le faire il y a une parenthèse qui manque
+29:1829 minutes et 18 secondesalors c'est-à-dire avant l'exécution de la méthode process vous voulez afficher un message par exemple ici
+29:2629 minutes et 26 secondeseuh from before voilà from login
+29:3629 minutes et 36 secondesaspect before alors ça c'est juste pour faire un premier test c'estàd avant
+29:4529 minutes et 45 secondesl'exécution de la méthode process alors si vous vous essayez d'exécuter l'application alors déjà ici
+29:5429 minutes et 54 secondesvous voyez bien que là on cible bien une méthode qui qui existe et là il est là donc ici code advice voilà il vous dit
+30:0130 minutes et 1 secondequ'il y a pas de méthode ici ça c'est quelque chose qui qui n'a pas euh qu' n'a pas trop trouvé alors pourquoi tout
+30:1030 minutes et 10 secondessimplement parce que euh alors process plutôt ce qu'on va
+30:2030 minutes et 20 secondesfaire plutôt c'est alors la méthode si vous voulez on va utiliser donc ce qu'on a l'habitude de faire
+30:2930 minutes et 29 secondesdonc c'està-dire pour toutes tout c'estàdire je m'intéresse à toutes les méthodes quel que soit le type retourner
+30:3730 minutes et 37 secondesqui se trouve dans le le package le package donc ça c'est le package donc je m'intéresse au package
+30:4530 minutes et 45 secondespar exemple man
+30:5330 minutes et 53 secondesmétier service plutôt service donc ça c'est le package point quel que
+31:0131 minutes et 1 secondesoi les les méthodes et quels que soi les paramètres
+31:1031 minutes et 10 secondesici alors jusque là donc ça peut sembler on va dire la syntaxe est correcte mais
+31:1731 minutes et 17 secondessi vous exécutez si vous regardez bien donc si vous exécu vous allez voir que votre aspect il va pas s'appliquer
+31:2531 minutes et 25 secondesd'abord c'est tout à fait normal ici alors pourquoi parce que en fait dans Spring le tissage se fait d'une manière
+31:3431 minutes et 34 secondesdynamique c'estàdire que les ASP dynami c'estd vont sintercaler au moment de
+31:4131 minutes et 41 secondesl'exécution ça fait pas au moment de la compilation ça c'est la première des choses la PR si vous regardez dans la
+31:4831 minutes et 48 secondesconfiguration de votre environnement si vous regardez le comp compiler ici
+31:5831 minutes et 58 secondesalors si vous regardez donc Java compiler vous allez trouver que vous compilez avec Java C alors que la dernière fois on compilit avec aspect
+32:0532 minutes et 5 secondesJC donc c'estàdire c'est une simple compilation Java donc il n'y a pas de il n'y a pas de de tissage au moment de la
+32:1332 minutes et 13 secondesla compilation donc ça c'est la première des choses deuxièmement donc ce qui fait que maintenant un aspect spring op ça doit
+32:2232 minutes et 22 secondesêtre lui-même un composant spring c'està-dire il faut absolument utiliser la notation component ça doit être un comp spring parce que si c'est pas un
+32:2932 minutes et 29 secondescomposant spring donc ça va pas euh si ce n'est pas un composant spring donc
+32:3632 minutes et 36 secondesdonc ça ça va pas marcher parce que donc au moment de on va dire de l'exécution
+32:4332 minutes et 43 secondesde l'application cet aspect là doit être instancé par Spring d'abord donc ça doit être un composant spring premièrement et
+32:5132 minutes et 51 secondesquand c'est un composant spque vous allez voir d'ailleurs ici que maintenant vous pouvez regarder que c'est-à-dire ce
+32:5832 minutes et 58 secondesce c'est-à-dire ce ce code advice donc il va cibler un ensemble de de méthodes qui peuvent être qui qu'on va voir tout
+33:0633 minutes et 6 secondesà l'heure ça c'est la première condition la deuxème c'est que il faut activer avec l'annotation il faut utiliser
+33:1233 minutes et 12 secondesl'annotation inable auto aspect aspect g autoproxy alors en fait cette annotation
+33:2133 minutes et 21 secondeslà euh c'est cette annotation là euh c'est elle qui va permettre de de demander à à spring euh voilà au
+33:2933 minutes et 29 secondesdémarrage euh active-moi euh C dans cette classe là va chercher dans le les on va dire va chercher dans l'ensemble
+33:3833 minutes et 38 secondesdes points 4 que nous avons ici il va chercher à chaque fois qu'il trouve euh un.4 ben il va euh créer un proxy donc
+33:4533 minutes et 45 secondesil va générer un proxy euh qui va se charger donc de de d'implémenter euh bien sûr ce ce code
+33:5233 minutes et 52 secondesadvice alors ça c'est le c'est ce que nous avons ici pour le moment voilà
+34:0134 minutes et 1 secondebefore voilà alors ça c'est les premières conditions donc ça doit être un component et en même temps ça doit
+34:0834 minutes et 8 secondesêtre voilà ça doit être il faut utiliser la notation aspect également inible aspect autoproxy aspect
+34:1734 minutes et 17 secondesg autoproxy alors ça c'est les conditions qu'il faut faire qu' faut qu'il
+34:2334 minutes et 23 secondesfaut satisfaire pour pouvoir créer un en terme de syntaxe hein alors ici donc euh si vous exécutez
+34:3334 minutes et 33 secondesvous voyez ça marche toujours pas alors parce qu'il y a quelque chose qui qui est raté euh alors sauf que au lieu d'utiliser
+34:4134 minutes et 41 secondesbase package donc vous pouvez utiliser directement le parce que quand vous utilisez base package c'est-à-dire le package de base hein c'est-à-dire il va
+34:4934 minutes et 49 secondesscanner tout le tous les c'est-à-dire on va dire il faut mettre ça il faut il faut mettre ma. N7
+34:5734 minutes et 57 secondesc'est-à-dire il va scanner tous les packages qui descend de ce package làah autrement dit donc c'est pour spécifier on va dire les
+35:0435 minutes et 4 secondespackages il faut mettre ici directement values et là donc vous pouvez spécifier un tableau de package alors comme ici on
+35:1435 minutes et 14 secondesva utiliser ma.net quoi
+35:2135 minutes et 21 secondesmanet.sice et le deuxè package c'est manaspect alors ici donc ça c'est vous êtes en
+35:3135 minutes et 31 secondestrain de de lui demander de scanner ces deux packages là alors maintenant si vous exécutez en
+35:3835 minutes et 38 secondesprincipe donc l'aspect devrait fonctionner alors ce n'est pas quand même le nom le nom du package le nom du
+35:4635 minutes et 46 secondespackage n'est pas bon c'est çaect d'accord très bien merci merci de le dire alors ici donc le
+35:5635 minutes et 56 secondespackage alors le package ici aspect ouais voilà tout à fait ok alors ici
+36:0336 minutes et 3 secondesc'est aspect ouais j'ai mal écrit le package alors je vais le
+36:1036 minutes et 10 secondesrenommer aspect d'ailleurs je je me je me posais
+36:2036 minutes et 20 secondesla la question tout à l'heure alors ça c'est c'est maintenant notre package celui-là on va le supprimer alors nous avons bien
+36:2936 minutes et 29 secondes[Musique]
+36:3336 minutes et 33 secondesexeccution alors quel que soit le type retourner parce que normalement vous pouvez spécifier donc
+36:4236 minutes et 42 secondesune méthode directement là alors execcution public
+36:5436 minutes et 54 secondesalors before alors
+37:0937 minutes et 9 secondesexecution execution public void ça devrait marcher normalement parce que quand vous mettez
+37:1637 minutes et 16 secondesla signature de la méthode ici process
+37:2737 minutes et 27 secondesnon c'est pas normal c'est pas
+37:5037 minutes et 50 secondesnormal alors si ça marche voilà alors c'est bon donc il n'y a pas
+37:5937 minutes et 59 secondesde problème mais pourquoi il parce que normalement bon ça veut dire que je suis juste en fait la navigation qui qui ne
+38:0738 minutes et 7 secondesmarche pas ici dans les de voilà alors en principe alors si vous
+38:1438 minutes et 14 secondesavez si vous exécutez donc l'application alors comme vous voyez ici donc vous avez bien un
+38:2138 minutes et 21 secondesmessage qui s'affiche juste avant ici donc vous avez Business Process vous
+38:2938 minutes et 29 secondesavez before from plutôt from login aspect before donc c'est-à-dire qu'il va s'exécuter avant mais en même temps vous remarquez
+38:3738 minutes et 37 secondesune chose qui est très importante c'est que à ce niveau-là alors quand vous affichez le la classe
+38:4638 minutes et 46 secondesici alors cette fois-ci ce n'est plus votre application ne pointe plus vers la classe remarquez ici la classe pour vous
+38:5338 minutes et 53 secondesc'est l'interface émitique qu'est-ce qu'il vous retourne ben il vous retourne un proxy ce qui a été généré dynamiquement et justement qui qui qui
+39:0239 minutes et 2 secondesqui va s'intercaler entre l'application ça veut dire que cette fois-ci on est dans ce contexte
+39:1939 minutes et 19 secondeslà donc on est dans ce dans ce contexte là que nous avons euh cette fois-ci donc
+39:2739 minutes et 27 secondesnotre application elle utilise un objet de type imétier mais ce qui est plutôt retourné c'est plutôt c'est l'aspect donc c'est-à-dire que quand vous appelez
+39:3639 minutes et 36 secondesla méthode finalement vous passez par par l'intermédiaire de l'intermédiaire de
+39:4339 minutes et 43 secondesl'aspect alors ça c'est voilà donc ça c'est quelque chose qui est qui est fait
+39:4939 minutes et 49 secondesici alors maintenant si on revient à la suite alors ici donc je vais utiliser
+39:5739 minutes et 57 secondesdonc la syntaxe directement comme ça bon je peux utiliser donc exution quel que soit le type retourné qui se trouve dans
+40:0540 minutes et 5 secondesle package maors ici je peux utiliser directement la classe parce que tout à l'heure j'ai
+40:1140 minutes et 11 secondesmal écr la syntaxe donc le package classe alors je m'intéresse à la classe quelle que soit la
+40:2040 minutes et 20 secondesclasse alors si vous mettez encore point point plutôt pointilà service euh point point euh
+40:2940 minutes et 29 secondesalors point point ça veut dire quoi euh étoile alors point point ça veut dire quel que soit la profondeur c'est-à-dire
+40:3740 minutes et 37 secondesvous pouvez avoir le package ma.n7.sice x.y. Z et cetera ensuite point quelle que soit la méthode et
+40:4540 minutes et 45 secondesquels que soient les paramètres alors ici donc également ça va marcher alors dans ce cas-là donc le le on va dire ce
+40:5240 minutes et 52 secondesce cet aspect là il va ce ce code advice il va concerner toutes les méthodes qui se trouve dans euh toutes les classes du package métier alors ici donc ce qui
+41:0141 minutes et 1 secondenous donne quelque chose comme ça vous voyez donc avant l'exécution de Business Process je vois ici le un message qui s'affiche et avant l'exécution de la
+41:1041 minutes et 10 secondesméthode compute je vois également euh un message qui va être logué alors dans mon exemple ici pour faire la journalisation
+41:1841 minutes et 18 secondesje vais pas utiliser donc je vais pas utiliser donc before mais je vais utiliser round alors comme ça je vais loguer je vais euh loguer si vous voulez
+41:2741 minutes et 27 secondesla durée d'exécution de la méthode alors pour cela je vais utiliser ici euh donc j'ai besoin de déclarer donc proceding
+41:3541 minutes et 35 secondesjoint point comme la dernière fois donc on utilise les mêmes déclarations c'està-dire ici procceeding joint point
+41:4241 minutes et 42 secondeset là j'affiche le message before before si vous voulez afficher le le nom de la méthode vous pouvez
+41:5141 minutes et 51 secondesutiliser donc proceding jointpg signature par exemple c'est la signature de la méthode et en même temps
+41:5941 minutes et 59 secondesje vais calculer à l'entrée la durée c'estàdire le Time à l'entrée langue
+42:0642 minutes et 6 secondesT1 avant l'exécution de la méthode c'est système cur
+42:1442 minutes et 14 secondestime millisecondes j'appelle la méthode alors la méthode en principe c'est pour
+42:2242 minutes et 22 secondesl'appeler c'ested jointceed donc j'appelle la méthode je retourne le résultat alors le résultat
+42:3042 minutes et 30 secondescomme ça peut être soit void soit object donc d'une manière générale je déclare un objet de type Object c'est-à-dire la
+42:3842 minutes et 38 secondesméthode va retourner un objet de type Object et je vais juste faire un trose
+42:4742 minutes et 47 secondestrable ici et après l'exécution donc la méthode s'exécute bon après l'exécution je vais
+42:5542 minutes et 55 secondesafficher le message after ici ça c'est
+43:0743 minutes et 7 secondesafter après l'exécution de la méthode j'affiche la durée la durée
+43:2043 minutes et 20 secondesd'exécution et la d'exécution c'est t2- T1 mais bien sûr il faut calculer T2
+43:2743 minutes et 27 secondesil faut plutôt relever l'instant T2 après l'exécution en utilisant encore
+43:3343 minutes et 33 secondesune variable T2 égal système cur donc t2-
+43:4243 minutes et 42 secondesT1 et je retourne le résultat return result c'està-dire que l'aspect il va le résultat qu'il a
+43:5043 minutes et 50 secondesrécupéré à partir la méthode il devrait le le retourner alors dans ce caslà si la méthode ici le code ADV advice il doit
+43:5843 minutes et 58 secondespas être déclaré de type void donc il va retourner un objet de type Object alors tout ça c'est de on va dire
+44:0644 minutes et 6 secondesc'est de le ça c'est la la journalisation alors si vous exécutez vous allez
+44:1644 minutes et 16 secondesvoir vous remarquez bien qu'il s'agit maintenant votre votre objet euh qui implémente l'interface il pointe vers le
+44:2344 minutes et 23 secondesproxy il s'appelle proxy 19 bon ça c'est vous voyez donc il utilise CG lib on va dire il va utiliser donc son mécanisme
+44:3044 minutes et 30 secondespour générer dynamiquement un proxy et quand vous appelez la méthode ici pour vous quand vous appelez la méthode dans
+44:3744 minutes et 37 secondesl'application quand vous appelez la méthode compute ou bien la méthode ici
+44:4444 minutes et 44 secondeseuh c'est ça process quand vous appelez la méthode process vous êtes bien en train de faire appel à la méthode
+44:5244 minutes et 52 secondesprocess de de l'aspect donc c'està-dire que l'aspect il va euh euh c'est-à-dire ce cet aspect- là qui a été généré euh
+45:0045 minutesvous appelez la méthode process de de de l'aspect euh before il va euh relever le temps à l'entrée il appelle la méthode
+45:0945 minutes et 9 secondesça c'est quoi c'est proceding jointp.pris point proceed plutôt pour exécuter la méthode qui va retourner le
+45:1645 minutes et 16 secondesrésultat après je récupère le résultat donc j'affiche la durée de d'exécution de la méthode et ça c'est pour la journalisation ça c'est le même exemple
+45:2545 minutes et 25 secondesqu'on avait déjà fait la dernière fois ici et ça nous donne quelque chose comme ça c'estàd
+45:3145 minutes et 31 secondesavant donc voyz donc ici be ça espace qu'il faut mettre avant la méthode process lae process la duré d'exécution
+45:4145 minutes et 41 secondesen millise 3 m ici c'est laée d'exécution et là vous avez le résultat
+45:4745 minutes et 47 secondesretournffiche
+45:5945 minutes et 59 secondesvoilà alors ça c'est le premier aspect je mets ici des espaces l'aspect journalisation alors
+46:0746 minutes et 7 secondessauf que pour loger donc vudrait mieux utiliser donc euh euh un système de de journalisation par exemple je vais utiliser logger de java. utile
+46:1646 minutes et 16 secondesdirectement égal loggerget log la classe directement log
+46:2446 minutes et 24 secondeseuh log aspect point class pointgn par
+46:3346 minutes et 33 secondesexemple et au lieu de faire système.print je vais je vais utiliser
+46:4546 minutes et 45 secondeslogerinoci loger info
+46:5246 minutes et 52 secondesvoilà et ça ça donne quelque chose de mieux comme ça on peut distinguer les messages de de de
+47:0147 minutes et 1 secondel'aspect voilà donc tout ce que vous voyez là en rouge donc c'est c'est des messages qui sont logués voyez donc ici before
+47:0947 minutes et 9 secondesafter je vois ici la durée de tout ça ça vient de de de l'aspect et donc et après
+47:1847 minutes et 18 secondesla méthode process s'exécute voilà alors ici
+47:4647 minutes et 46 secondesvoilà alors en fait de toute façon euh là donc je vois bien que ici les messages de parce qu'en fait les messages de de de journalisation euh
+47:5547 minutes et 55 secondescomme je vous ai montré la dernière fois on peut les rediriger vers un un fichier de log euh et on peut voir tous tous ces messagesl de de cette
+48:0448 minutes et 4 secondesmanière est-ce que c'est clair pour ce premier cas oui monsieur c'est clair c'est clair
+48:1248 minutes et 12 secondespour tout le monde oui alors ça c'est le donc le premier aspect aspect j euh plutôt avec Spring
+48:2148 minutes et 21 secondesop alors maintenant euh comme je viens de dire donc au niveau de l'application juste euh pour ne pas scanner tous les packages donc dans les bonnes pratiques
+48:3048 minutes et 30 secondesvous utilisez tout simplement le package vous scannez le le vous pouvez utiliser B package par exemple ou tout simplement vous mettez par exemple ici
+48:3848 minutes et 38 secondesma.nz alors si vous vous le laissez comme ça en principe ça devrait marcher
+48:5148 minutes et 51 secondeségalement donc avant process après process avant compute après
+48:5848 minutes et 58 secondescompute alors d'ailleurs c'est spring booot c'est ce qu'il fait donc vous l'avez remarqué par défaut spring booot il il vous demande toujours que toutes
+49:0649 minutes et 6 secondesles classes que vous voulez créer doivent se trouver à l'intérieur du package de l'application parce que spring boot pour lui donc il prend quoi
+49:1349 minutes et 13 secondesici euh de le package de base mais il prend le même package de l'application d'ailleurs vous pouvez euh au lieu de mettre le package de base vous pouvez
+49:2149 minutes et 21 secondesprendre le c'est le package de de de cette de cette de de l'application et ça c'est vous aurez quelque chose d'équivalent à ce qui se fait au niveau
+49:2949 minutes et 29 secondesde Spring boot alors le plus important ici c'est que vous remarquez bien que vous avez ici
+49:3749 minutes et 37 secondesun vous avez ici euh quand vous appelez spring pour injecter un objet comme ici
+49:4449 minutes et 44 secondesl'objet de type imitier bon qu'est-ce qu'il vous injecte ben tout simplement il vous injecte un objet qui implémente
+49:5349 minutes et 53 secondesle un objet qui implémente l'interface émité mais objet là ce n'est pas votre classe métier c'est plutôt c'est le c'est le proxy que vous voyez là et ce
+50:0350 minutes et 3 secondesproxy ils sont générés dynamiquement donc iles sont générés dynamiquement au moment de l'exécution de l'application alors ça c'est la remarque
+50:1250 minutes et 12 secondesprincipale bon après donc vous pouvez améliorer donc votre c'est-à-dire votre aspect de journalisation ça je vous
+50:1950 minutes et 19 secondeslaisserai faire vous n'avez qu'à regarder un peu ce que nous avons fait la dernière fois vous pouvez ajouter un fichier de log et cetera et cetera vous pouvez un peu les choses qu'on voulait
+50:2950 minutes et 29 secondesalors maintenant on va on va essayer donc de faire sauf que au lieu de c'est-à-dire d'utiliser donc au lieu
+50:3650 minutes et 36 secondesd'utiliser par exemple un willcart de cette manière-là je voudrais introduire les annotations c'est-à-dire je voudrais c'est à moi de spécifier queles sont les
+50:4550 minutes et 45 secondesméthodes que je veux journaliser et queles sont les méthodes que je veux pas donc c'est-à-dire je vais utiliser un marqueur qui permet de spécifier les
+50:5250 minutes et 52 secondesméthodes à les opérations à journaliser alors c'est c'est pour cela donc je vois ici
+50:5950 minutes et 59 secondeseuh je vois ici donc dans ma en fait dans la la classe
+51:0751 minutes et 7 secondesmétier implémentation ce que je vais faire ben je vais ajouter une annotation par exemple log je l'appelle comme ça
+51:1651 minutes et 16 secondeslog c'est une annotation que je vais créer alors pour la créer donc je vais utiliser create euh voilà
+51:2451 minutes et 24 secondesannotation je vais la mettre comme c'est une annotation qui va être utilisée par l'aspect donc je vais la mettre dans le package
+51:3451 minutes et 34 secondesaspects voilà alors ça c'est une annotation tout simplement que je vais utiliser alors c'est-à-dire que si vous
+51:4351 minutes et 43 secondesdites maintenant quand vous mettez ici l'annotation log ici ça veut dire que je veux journaliser cette méthode là alors dans
+51:5051 minutes et 50 secondesce cas-là notre aspect on va le changer ici alors au lieu d'utiliser execution
+51:5951 minutes et 59 secondesalors vous allez et là c'est propre à Spring op vous utilisez annotation et c'est quoi l'annotation
+52:0652 minutes et 6 secondesl'annotation s'appelle tout simplement log et vous pouvez spécifier le package par exemple vous pouvez mettre ma insaspect.
+52:1852 minutes et 18 secondeslog sinon de toute façon vous l'importez ça ça ça va marcher également alors si c'est comme si vous êtes en train de dire que alors alors toutes les les
+52:2752 minutes et 27 secondestoutes le c'est-à-dire tous les ENF jusqu'à présent c'est M c'est pour nous c'est c'est des méthodes mais après dans notre annotation on peut l'appliquer à
+52:3452 minutes et 34 secondesd'autres d'autres il peut s'appliquer aux classes il peut s'appliquer à d'autres à d'autres éléments de de la
+52:4252 minutes et 42 secondesstructure de l'application c'est pour cela tout à l'heure il va falloir qu'on limite on va dire que c'est une annotation qui peut s'appliquer que pour
+52:5052 minutes et 50 secondesles méthodes et toutes les méthodes qui qui disposent donc de de cette annotation log donc ils
+52:5852 minutes et 58 secondesvont être ciblés par par c'est-à-dire par ce par ce cet
+53:0753 minutes et 7 secondesaspect alors je vois toujours que ici bon je sais pas qu'est-ce qui se passe je pense qu'il faudrait là il faudrait parce que là
+53:1553 minutes et 15 secondesc'est pas normal parce que normalement si je clique là il devrait vous afficher le quelles sont les méthodes voyez ça marche bien mais il y a quelque chose
+53:2253 minutes et 22 secondesqui qui fait que bon mon IDE n'arrive pas alors bon ça
+53:2953 minutes et 29 secondesc'est c'est quelque chose de temporaire mais ça c'est c'est un problème qui qui va pas empêcher votre application de
+53:3853 minutes et 38 secondesfonctionner alors si j'exécute maintenant l'application vous verrez également que ça va marcher parce que là toutes les
+53:4553 minutes et 45 secondesméthodes vont être loguées parce qu'il va retrouver voyez donc ici ça marche donc vous avez before process after
+53:5453 minutes et 54 secondesprocess vous avez before compute et after compute
+54:0254 minutes et 2 secondesalors ça veut dire que maintenant ici c'est encore mieux parce que c'est le développeur qui va décider il va dire voilà c'est cette méthode là je vais la
+54:1154 minutes et 11 secondesjournaliser et c'est là je veux pas donc là vous êtes en train de mettre des marqueurs et si vous exécutez donc on va regarder
+54:2154 minutes et 21 secondesque il y a que la méthode process qui va être journalisée comme vous le voyez ici vous voyez donc before process after
+54:2854 minutes et 28 secondesprocess mais par contre l'appel à la méthode compute donc n'est pas concerné alors bien s l'annotation log
+54:3754 minutes et 37 secondesil faudrait juste quand vous créz une annotation vous avez vous avez donc vous utilisez
+54:4554 minutes et 45 secondesl'annotation retention pour spécifier d'abord est-ce que votre annotation il va être interprété au moment de la
+54:5254 minutes et 52 secondescompilation ou bien au moment de l'exécution donc ici donc c'est run c'està-dire c'est une annotation qui
+55:0055 minutesva être interprétée au moment de l'exécution et par la suite donc on va
+55:0855 minutes et 8 secondesspécifier comme quoi il va s'appliquer que au méthodes donc on utilisant
+55:1655 minutes et 16 secondestarget alors target ici donc vous voyez donc ici on va spécifier ici
+55:2555 minutes et 25 secondesméthode alors c'est une manière de dire que cette annotation là laannotation log il va s'appliquer uniquement au méthodes bon ça c'est pour être un peu plus
+55:3355 minutes et 33 secondesprécis comme ça si vous la mettez dans si vous la mettez par exemple sur sur je sais pas parce que si vous la mettez sur un classe ça n'a pas de sens pour vous
+55:4255 minutes et 42 secondeslog ça n'a pas de sens d'ailleurs il va pas l'accepter pourquoi parce que il utilise utilise un
+55:4855 minutes et 48 secondestarget plutôt target méthode ici
+55:5755 minutes et 57 secondesest-ce que c'est clair il y a des messages pour les
+56:0656 minutes et 6 secondesautres est-ce que c'est clair pour tout le monde vous écrivez un message par que maintenant je vais passer à l'étape suivante bon parfait alors donc je pense
+56:1656 minutes et 16 secondesqu'on a compris le principe
+56:2856 minutes et 28 secondesalors si nous avons compris le principe donc on on va faire maintenant un autre on va créer un autre aspect de la
+56:3556 minutes et 35 secondesgestion de la partie sécurité donc dans lequel on va utiliser d'autres d'autres
+56:4156 minutes et 41 secondesconcepts je vais créer donc ce que je vais faire c'est que alors comment on va faire donc ce
+56:5056 minutes et 50 secondesqu'on va faire c'est que d'après l'énoncé si vous voulez je vais créer une are annotation que je vais utiliser
+56:5756 minutes et 57 secondesl'annotation sec aspect dans lequel je peux spécifier les rôles de l'utilisateur qui doit être authentifier pour accéder une t
+57:0657 minutes et 6 secondesopération c'estd dans mon métier par exemple ici je vais devoir utiliser
+57:1857 minutes et 18 secondesl'annotation sec par exemple aspect
+57:2657 minutes et 26 secondesalors Secur by aspect mais en même temps dans annotation Secur je vais utiliser des r je peux spécifier les rô ici c'est
+57:3457 minutes et 34 secondesun tableau c'est pour accéder à cette mé l'utilisateur doitreentif avec les r par exemple user et R admin on va faire
+57:4457 minutes et 44 secondesquelque chose qui similaire à ce que fait spring security comme ça vous aurez une idée comment ça se fait alors sauf
+57:5157 minutes et 51 secondesque bien sûr cette annotation il faut qu' soit créé cré l'annotation alors je vais la mettre dans le package
+57:5957 minutes et 59 secondestoujours aspects ok alors une fois que l'annotation est
+58:0758 minutes et 7 secondescréée bien sûr cette annotation là elle a des attributs donc il faut les ajouter alorsy ici donc cette annotation il doit
+58:1558 minutes et 15 secondesdisposer d'un d'un attribut rôle alors pour cela on va déclarer ici comme c'est
+58:2258 minutes et 22 secondesun attribut qui de type un tableau de chaîne de caractère je vais le déclarer comme ça r voilà c'est comme ça qu'on déclare les
+58:3058 minutes et 30 secondesattributs des annotations voilà alors ici donc si je
+58:3758 minutes et 37 secondesje reviens ici donc je peux utiliser cette annotation là là où je veux par exemple ici pour cette méthode je vais dire que l'utilisateur doit avoir le
+58:4558 minutes et 45 secondesrôle user admin pour cette méthode il doit avoir le rôle ici admin par exemple
+58:5358 minutes et 53 secondesforcément obligatoirement par exemple alors maintenant ce qu'on va faire c'est qu'on va créer un un aspect qui permet
+59:0059 minutesdonc de de prendre en considération cette annotation mais avant de le créer donc je vais d'abord ajouter une classe dans
+59:0859 minutes et 8 secondesmon contexte de l'application dans ma couche service donc j'ai besoin de créer une classe que je vais appeler security
+59:1759 minutes et 17 secondescontexte qui permet d'authentifier un utilisateur bon ça ça ça n'a rien à voir avec l'aspect donc c'est juste une application fonctionnelle je vais
+59:2459 minutes et 24 secondesappeler security contex texte euh dans laquelle je vais déclarer euh en fait je suppose que dans cette classe j'ai que des méthodes
+59:3359 minutes et 33 secondesstatiques des des attributs des méthodes statiques euh statique par exemple alors
+59:3959 minutes et 39 secondesje veux je peux le déclarer privé static string username alors on ditp pas il égal une
+59:4959 minutes et 49 secondeschaîne vide euh private static string password
+59:5859 minutes et 58 secondesmême chose et après je vais également retenir
+1:00:051 heure et 5 secondesdans le contexte de l'application les r les r de l'utilisateur authentifié c'est un
+1:00:171 heure et 17 secondestableau un tableau vide et après je vais créer une méthode
+1:00:231 heure et 23 secondesqui également statique void
+1:00:331 heure et 33 secondesauthentifié je vais authentifier un utilisateur je suppose pour authentifier un utilisateur je vais donner donc son
+1:00:391 heure et 39 secondesusername ce mot de passe mais en même temps je vais lui transmettre les rôles de l'utilisateur qui est
+1:00:471 heure et 47 secondesauthentifié ici c'est les r r alors cette méthode là tout ce qu'il
+1:00:551 heure et 55 secondesva faire on va faire quelque chose de plus simple on va tester if u c'est l'utilisateur u. equals euh par exemple
+1:01:021 heure, 1 minute et 2 secondesroot and password equals 1 2 3 4 alors
+1:01:111 heure, 1 minute et 11 secondesc'est-à-dire là bon je peux authentifier l'utilisateur dans ce cas-là je vais juste retenir username égal à U password
+1:01:201 heure, 1 minute et 20 secondesé= à P et également je vais retenir les rôles de l'utilisateur qui est authentifi ég à r
+1:01:281 heure, 1 minute et 28 secondeselse ça veut dire que l'utilisateur n'a pas le droit de d'accéder à l'application je vais générer une
+1:01:351 heure, 1 minute et 35 secondesexception new runtime exception alors l'exception ici
+1:01:441 heure, 1 minute et 44 secondesc'est euh voilà access D
+1:01:591 heure, 1 minute et 59 secondesvoilà alors ça c'est la méthode mais en même temps je vais ajouter une méthode qui toujours stati qui
+1:02:071 heure, 2 minutes et 7 secondesretourne qui Perquer estce que l'utilisateur
+1:02:141 heure, 2 minutes et 14 secondesr donc je lui donne un r il va me dire est-ce que l'utilisateur authentif à rle pour cela donc je vais
+1:02:231 heure, 2 minutes et 23 secondessimplement faire une B je vais parcourir les rôles pour chaque rôle si j'ai le paramètre je vais
+1:02:311 heure, 2 minutes et 31 secondesl'appeler rle pour chaque r c'est la même chose r ici et là je vais mettre rôle pour chaque rôle de la
+1:02:411 heure, 2 minutes et 41 secondesliste des rôles je vais vérifier si rô si le rô
+1:02:471 heure, 2 minutes et 47 secondesest égal à r dans ce cas-là ça veut dire qu'il a ce rôle là donc je vais retourner
+1:03:011 heure, 3 minutes et 1 secondereturn true alors quand je retourne donc c'est pas la peine de continuer à chercher bon
+1:03:081 heure, 3 minutes et 8 secondesc'est déjà retourné donc voilà donc je je fais je pas besoin des
+1:03:161 heure, 3 minutes et 16 secondesaccolades alors sinon à la fin il va retourner FALSE c'est-à-dire sil s'il parcour les rôles
+1:03:251 heure, 3 minutes et 25 secondesil trouve pas donc il va il va retourner FALSE alors ça c'est une classe utilitaire dans laquelle je vais pour moi symboliser en fait le contexte de
+1:03:331 heure, 3 minutes et 33 secondessécurité de mon application alors ça veut dire que mon application quand il va démarrer l'application que j'ai créé
+1:03:401 heure, 3 minutes et 40 secondesquand il démarre il va commencer d'abord par authentifier l'utilisateur on va pas demander à l'utilisateur de saisir son
+1:03:481 heure, 3 minutes et 48 secondesusername pass on va juste faire quelque chose de plus plus simple seccurity contexte
+1:03:561 heure, 3 minutes et 56 secondessecurity contexte authenticate je vais authentifier un utilisateur rot par
+1:04:021 heure, 4 minutes et 2 secondesexemple avec le mot de passe 1 2 3 4 et en même temps je vais lui donner les
+1:04:081 heure, 4 minutes et 8 secondesrôles comme quoi cet utilisateur là je suppose
+1:04:171 heure, 4 minutes et 17 secondesnew cet utilisateur il a le rôle user
+1:04:281 heure, 4 minutes et 28 secondesalors user ou bien il a également le rôle adminor alors jusque là il a rien de
+1:04:371 heure, 4 minutes et 37 secondesspécial donc si vous exécutez l'application il va authentifier l'utilisateur du moment que l'utilisateur a le droit d'accéder à l'application donc en principe mon
+1:04:461 heure, 4 minutes et 46 secondesapplication va l'application va s'exécuter normalement si par exemple vous donnerz un utilisateur qui n'existe pas forcément il y a rien qui va se
+1:04:541 heure, 4 minutes et 54 secondespasser parce que il va m'afficher l'exception voyez donc l'accès il est interdit parce que là je je n'accepte
+1:05:021 heure, 5 minutes et 2 secondespas alors si par contre je suis authentifié mais maintenant ce qui m'intéresse un utilisateur qui est authentifié c'estàd que notre aspect il
+1:05:111 heure, 5 minutes et 11 secondesva pas gérer l'authentification mais plutôt il va gérer les autorisations parce que la dernière fois nous avons vu comment gérer comment intégrer le
+1:05:181 heure, 5 minutes et 18 secondessystème d'authentification dans notre petite application bon cette fois-ci je vais m'intéresser au rôle alors pour cela donc je vais créer
+1:05:271 heure, 5 minutes et 27 secondesun autre aspect une classe que je vais appeler euh je je peux l'appeler
+1:05:351 heure, 5 minutes et 35 secondesauthorization aspect alors authorisation aspect donc
+1:05:471 heure, 5 minutes et 47 secondesje vous rappelle que pour que ça soit un aspect donc vous utilisez l'annotation aspect vous utilisez l'annotation component bon l'ordre des annotations
+1:05:551 heure, 5 minutes et 55 secondesc'est pas important c'est un composant spring et la trè c'est auto enable auto voilà aspect
+1:06:041 heure, 6 minutes et 4 secondesautprxy très bien alors voilà alors ici donc je vais créer
+1:06:101 heure, 6 minutes et 10 secondesdonc la même chose un code advice ici qui
+1:06:171 heure, 6 minutes et 17 secondesva je peux le déclarer de typ void que je vais appeler
+1:06:231 heure, 6 minutes et 23 secondessecure et qui va donc l'événement round toujours ici autour de
+1:06:311 heure, 6 minutes et 31 secondesalors la même chose autour de quoi autour en fait de l'annotation c'est-à-dire de toutes les méthodes qui utilisent l'annotation
+1:06:401 heure, 6 minutes et 40 secondesannotation
+1:06:501 heure, 6 minutes et 50 secondesround alors round
+1:06:581 heure, 6 minutes et 58 secondesouais il faut mettre les chaînes de caractèrees plutôt c'est une
+1:07:051 heure, 7 minutes et 5 secondesvoilà alors round annotation et l'annotation pour nous
+1:07:121 heure, 7 minutes et 12 secondesc'est secured by aspect alors qu'est-ce qui manque il y a une parenthèse non c'est bon
+1:07:191 heure, 7 minutes et 19 secondesannotation secured by aspect alors ici donc vous pouvez mettre package mais comme on est dans le même
+1:07:281 heure, 7 minutes et 28 secondespackage ici donc il y a pas de il y a pas de problème alors sauf que cette fois-ci
+1:07:371 heure, 7 minutes et 37 secondesc'est un peu différent c'est-à-dire que toutes les méthodes qui utilisent la notation donc ils sont concernés par ça alors nous avons besoin de cette fois-ci
+1:07:441 heure, 7 minutes et 44 secondesde déclarer proceding joint point mais cette fois-ci dans mon mon mon mon aspect j'ai besoin de récupérer les les
+1:07:521 heure, 7 minutes et 52 secondesparamètres de l'annotation parce qu'en fait quand j'utilise l'annotation ici euh à ce niveau-là quand j'utilise cette
+1:08:011 heure, 8 minutes et 1 secondeannotation je récupère euh euh donc voyez que j'ai besoin de récupérer le paramètre rô alors comment récupérer les
+1:08:091 heure, 8 minutes et 9 secondesparamètres de de l'annotation au moment de l'exécution il va tout simplement on va
+1:08:171 heure, 8 minutes et 17 secondesutiliser il suffit de déclarer donc un objet de votre de type annotation ici
+1:08:251 heure, 8 minutes et 25 secondesalors votre annotation c'est secured by aspect ok comme ça ça c'est l'annotation mais
+1:08:331 heure, 8 minutes et 33 secondesquand vous utilisez ici un paramètre donc dans votre ici dans votre méthode vous voyez ici il comprend pas trop il
+1:08:421 heure, 8 minutes et 42 secondesvous dit bon ça c'est c'est des paramètres que il ils doivent il faut les ces paramètres de de cette méthode
+1:08:491 heure, 8 minutes et 49 secondesde l'aspect donc doivent être de ce code advice doivent être déclaré alors comment alors quand vous avez
+1:08:561 heure, 8 minutes et 56 secondesdans ce de situation avec on va utiliser d'abord onutiliser Val parce que ça c'est
+1:09:041 heure, 9 minutes et 4 secondesparfutation Val bien ça en
+1:09:091 heure, 9 minutes et 9 secondesfait notre point 4 deèule a pvez
+1:09:161 heure, 9 minutes et 16 secondesutiliser al SPFA de caractère dans laqu vous spécifie les paramètres alors les paramètr
+1:09:261 heure, 9 minutes et 26 secondesici je vais l'appeler proceding joint point ça c'est le premier paramètre virgule le deè paramètre c'est
+1:09:361 heure, 9 minutes et 36 secondescelui-là c'est secured by
+1:09:421 heure, 9 minutes et 42 secondesaspect alors Secur procing joint
+1:09:491 heure, 9 minutes et 49 secondespoint secured by aspect alors ça c'est la première des choses deè des choses c'est que quand vous vous déclarez un
+1:09:571 heure, 9 minutes et 57 secondesobjet de votre annotation alors ici dans le c'està-dire dans le l'expression annotation ici on va pas
+1:10:051 heure, 10 minutes et 5 secondesspécifier le nom de la classe mais plutôt vous spécifiez cette variable que vous avez ici c'est comme ça alors c'est normal
+1:10:141 heure, 10 minutes et 14 secondesparce queici donc il sait déjà que cette variable est les de types secured by aspect alors ça c'est c'est une cuisine interne de de Spring c'est que vous lui
+1:10:221 heure, 10 minutes et 22 secondesdites donc en quelque sorte alors toutes les méthodes qui utilisent Secur by aspect alors c'est quoi Secur
+1:10:301 heure, 10 minutes et 30 secondesby aspect est de type Secur by aspect mais en même temps il faut indiquer à Spring comme quoi en fait cet aspect là
+1:10:401 heure, 10 minutes et 40 secondesce code advice il reçoit donc deux paramètres le prier c'est c'esteding joint point et le deè c'est
+1:10:481 heure, 10 minutes et 48 secondesSecur by aspect ça c'est on va dire la syntaxe peut-être peut être fait
+1:10:551 heure, 10 minutes et 55 secondesautrement mais en fait spring op donc il a choisi donc cette manière un petit peu de déclarer les aspects c'est-à-dire de de gérer un peu
+1:11:031 heure, 11 minutes et 3 secondesles paramètres dans dans le dans les les dans les les codes
+1:11:101 heure, 11 minutes et 10 secondesadvice est-ce que c'est clair
+1:11:211 heure, 11 minutes et 21 secondesoui bien tout à fait alors maintenant ce que je vais faire du moment que j'ai maintenant l'aspect va s'exécuter
+1:11:291 heure, 11 minutes et 29 secondesqu'est-ce que je va faire je récupère d'abord les rôles de l'utilisateur string
+1:11:371 heure, 11 minutes et 37 secondesR de l'utilisateur qui est authentifi en utilisantpect je connais les
+1:11:451 heure, 11 minutes et 45 secondesr qui sont utilisés sur les annotations je VO bien
+1:11:511 heure, 11 minutes et 51 secondesici dans ma classe ici
+1:11:571 heure, 11 minutes et 57 secondesmétier là si c process pour moi les r ça va être user admin si c'est par exemple compute je récupère comme quoi c'est le
+1:12:061 heure, 12 minutes et 6 secondesrôle admin maintenant je vais regarder est-ce que l'utilisateur a l'un des rôles pour
+1:12:141 heure, 12 minutes et 14 secondescela donc je vais déclarer tout simplement alors qu'est-ce que je vais faire tout simplement je vais
+1:12:211 heure, 12 minutes et 21 secondesrécupérer je vais déclarer un Bouen par exemple
+1:12:351 heure, 12 minutes et 35 secondesauoriz false alors donc ce paramètre donc
+1:12:471 heure, 12 minutes et 47 secondesauorse et après je vais parcourir les rôles
+1:12:571 heure, 12 minutes et 57 secondesR de l'ensemble des rôles qui sont spécifiés dans laannotation et je vais
+1:13:031 heure, 13 minutes et 3 secondesregarder dans le voilà ici donc je vais
+1:13:101 heure, 13 minutes et 10 secondesregarder if security
+1:13:191 heure, 13 minutes et 19 secondescontext il y a une méthode qui s'appelle has R c'estàdire si en fait cette méthode là
+1:13:271 heure, 13 minutes et 27 secondesje vous rappelle qu'est-ce qu'il fait je lui donne le rôle mais il il me retourne soit ou c'est est-ce que l'utilisateur à r pas alors si c'est le cas
+1:13:371 heure, 13 minutes et 37 secondesif alors dans ce CASL ça veut dire que pour moi il est autorisé
+1:13:441 heure, 13 minutes et 44 secondesc'estdor alors dans ce CASL c'est pas la peine de continuer je peux utiliser break il a le droit de d'accéder à la méthode alors s'il a le droit d'accéder
+1:13:531 heure, 13 minutes et 53 secondesà la méthode ici voilà donc ça c'est du code dans mon aspect qui permet donc de de me dire
+1:14:001 heure et 14 minutesest-ce que l'utilisateur a le droit d'accéder à la méthode maintenant je vais faire un test if
+1:14:091 heure, 14 minutes et 9 secondesauor alors c'est ça veut dire que maintenant on peut utiliser proceding
+1:14:171 heure, 14 minutes et 17 secondesjointceed je laisse passer je peux exécuter la méthode bien sr ça vous le savez il faut d'ord faire
+1:14:261 heure, 14 minutes et 26 secondesunose trable en même temps je récupère un objet de type Object donc ça c'est égal à ça parce que
+1:14:351 heure, 14 minutes et 35 secondesça je sais pas que en fait la méthode ça peut retourner un type quelconque object et dans ce cas-là je vais retourner le
+1:14:431 heure, 14 minutes et 43 secondesrésultat je vais pas le retoucher je vais pas le le toucher si vous voulez pas de problème alors dans ce cas-là la méthode
+1:14:521 heure, 14 minutes et 52 secondesen fait au lieu de void ici donc je vais retourner à un objet de type Object voilà Sgal sinon toute façon le
+1:15:021 heure, 15 minutes et 2 secondesle reste sinon c'estàdire parce qu'en fait si si oui je retourne déjà le résultat sinon je vais utiliser je vais générer une
+1:15:121 heure, 15 minutes et 12 secondesexception new run time
+1:15:191 heure, 15 minutes et 19 secondesexception vous n'êtes pas autorisé
+1:15:391 heure, 15 minutes et 39 secondesalors vous n'êtes pas autorisé donc ça c'est B spring sécurité souvent c'est c'est quelque chose c'est 403 c'est le
+1:15:471 heure, 15 minutes et 47 secondesc'est le en fait il retourne avec une réponse HTTP dans le status code é ég 403 alors voilà alors ici donc
+1:15:571 heure, 15 minutes et 57 secondesvous avez créé un aspect on va regarder si ça marche alors j'exécute
+1:16:081 heure, 16 minutes et 8 secondesl'application alors là je vois déjà quelque chose qui cloche l'annotation Secur by aspect euh voilà euh vous voyez
+1:16:161 heure, 16 minutes et 16 secondesdonc euh runtime euh retention donc ça
+1:16:261 heure, 16 minutes et 26 secondesla même chose ici Secur aspect alors c'est une
+1:16:351 heure, 16 minutes et 35 secondesannotation qui va être interprété au moment de de la de l'exécution et target c'est
+1:16:431 heure, 16 minutes et 43 secondesdes méthodes voil donc ça c'est juste pour qu'on soit plus précis
+1:16:551 heure, 16 minutes et 55 secondesalors je vois ici donc donc vous voyez ici donc mon euh mon mon application il y a pas de problème il il s'exécute moi ma
+1:17:041 heure, 17 minutes et 4 secondesjournalisation marche bien et cetera et cetera mais par contre si je tente de de m'authentifier avec par exemple un
+1:17:121 heure, 17 minutes et 12 secondesutilisateur je vais faire quelque chose ici je suppose que cet utilisateur a le rôle user ici celui qui authentifie là
+1:17:201 heure, 17 minutes et 20 secondesle rôle user alors que dans mon application euh pour moi pour faire process ça peut être soit user soit
+1:17:271 heure, 17 minutes et 27 secondesadmin mais par contre pour faire compute euh ça doit être admin alors si on exécute l'application on va voir que
+1:17:351 heure, 17 minutes et 35 secondescompute va s'exécuter ici voz donc euh euh compute euh il est là Business
+1:17:421 heure, 17 minutes et 42 secondesProcess donc il y a pas de problème plutôt la méthode process' exécute et pas de problème mais par
+1:17:501 heure, 17 minutes et 50 secondescontre ici euh pour l'exécution de l'opération bah il vous dit euh vous n'êtes pas autorisé voyez donc on peut
+1:17:581 heure, 17 minutes et 58 secondespas vous n'êtes pas autorisé de d'exécuter l'opération parce qu'il n'a pas le le le le droit
+1:18:101 heure, 18 minutes et 10 secondesici alors ça c'est ça marche bien il y a pas de souci alors quoi d'autre qu'est-ce qu'on va faire d'autre
+1:18:191 heure, 18 minutes et 19 secondeseuh alors si vous vous dites par exemple ici ça doit être admin et l'autre ça doit être admin donc ça veut dire que
+1:18:261 heure, 18 minutes et 26 secondesBen ni l'une ni l'autre ne vont s'exécuter je suis bien authentifié mais
+1:18:351 heure, 18 minutes et 35 secondesje suis pas autorisé alors maintenant dans votre application si vous faites un try catch
+1:18:411 heure, 18 minutes et 41 secondesdonc vous pouvez intercepter ça try je vais faire tout
+1:18:521 heure, 18 minutes et 52 secondesça catch je suppose que je suis dans la couche
+1:19:011 heure, 19 minutes et 1 secondeprésentation j'affiche l'exception point get
+1:19:101 heure, 19 minutes et 10 secondesmessage alors j'exécute voyez ici donc je suis pas autorisé donc là je peux pas
+1:19:171 heure, 19 minutes et 17 secondesje suis pas autorisé alors si vous voulez je suis pas autorisé d'exécuter la première opération donc il a déjà
+1:19:241 heure, 19 minutes et 24 secondesgénérer l'exception donc ça c'est sinon euh euh on peut faire un TR cas pour chaque
+1:19:331 heure, 19 minutes et 33 secondesméthode ici euh et dans ce cas-là on peut par exemple le c'est-à-dire je suis pas autorisé d'exécuter la première
+1:19:401 heure, 19 minutes et 40 secondesméthode je casse je fais un cache de l'exception et après je suis je peux passer à l'étape suivante et cetera bon ça ça vous savez le faire ça c'est c'est
+1:19:481 heure, 19 minutes et 48 secondespurement c'est la programmation classique alors que si je suis par exemple ici euh là c'est un problème
+1:19:561 heure, 19 minutes et 56 secondesd'authentification si l'utilisateur n'existe pas alors carrément c'est là je suis pas autorisé donc ça c'est c'est
+1:20:041 heure, 20 minutes et 4 secondesplutôt donc ça c'est la partie le problème de plutôt de d'authentification dans secécurité contexte là on a fait
+1:20:111 heure, 20 minutes et 11 secondesici je suis euh autorisé de je je suis
+1:20:191 heure, 20 minutes et 19 secondesauthentifié avec le rôle euh admin admin par
+1:20:281 heure, 20 minutes et 28 secondesexemple alors logiquement j'ai d'après la configuration que j'ai ici voilà je dois être ADM pour accéder à ces
+1:20:361 heure, 20 minutes et 36 secondesopérations là donc là il y a pas de souci donc voyz ici l'application s'exécute normalement
+1:20:441 heure, 20 minutes et 44 secondesj'ai process j'ai compute alors après si je dis ici par exemple pour process ça peut être soit
+1:20:521 heure, 20 minutes et 52 secondesadmin soit user alors dans ce cas-là si je suis
+1:21:011 heure, 21 minutes et 1 secondeadmin et j'ai également le rô user
+1:21:081 heure, 21 minutes et 8 secondesplutôt alors sais pas ce que j'ai fait là ça doit être soit admin soit user alors que là c'est
+1:21:151 heure, 21 minutes et 15 secondesadmin alors suppant je suis authentifié en tant que user
+1:21:301 heure, 21 minutes et 30 secondesalors qu'est-ce que j'ai voilà je suis pas autorisé euh plutôt donc voyez donc ici Business Process donc il y a pas de
+1:21:371 heure, 21 minutes et 37 secondesproblème il s'exécute mais après je suis pas autoriser accéder à l'opération alors là si vous voulez être plus précis dans l'aspect ici dans l'aspect
+1:21:461 heure, 21 minutes et 46 secondesd'autorisation euh donc ici je suis pas autorisé d'accéder bah
+1:21:561 heure, 21 minutes et 56 secondesà l'opération proceding joint point voilà get
+1:22:041 heure, 22 minutes et 4 secondessignature alors comme ça vous êtes un peu plus précis dans votre aspect voilà je suis
+1:22:121 heure, 22 minutes et 12 secondespas autorisé d'accéder à la méthode computeci voilà alors ça c'est si vous
+1:22:211 heure, 22 minutes et 21 secondesvoulez alors je peux dire que ces deux exemples là sont suffisants pour pour vous montrer comment travailler avec Spring op et vous voyez comment créer
+1:22:301 heure, 22 minutes et 30 secondesles annotations parce que ça c'était la question que vous vous m'avez posé la dernière fois euh donc comment utiliser des annotations que vous intégrez dans
+1:22:381 heure, 22 minutes et 38 secondesvos applications alors maintenant vous savez le faire c'est très important euh et en même temps vous avez vu que
+1:22:461 heure, 22 minutes et 46 secondescomment utiliser donc comment intégrer ces annotations là dans dans l'application bon après il reste quelques petits détails j'ai pas parlé
+1:22:531 heure, 22 minutes et 53 secondesde tout parce parce qu'il faut regarder la documentation de il faut regarder la documentation de de de Spring AOP elle
+1:23:011 heure, 23 minutes et 1 secondeest très détaillé euh vous y trouverez d'autres d'autres codes advice que vous pouvez utiliser
+1:23:081 heure, 23 minutes et 8 secondeseuh ici bon euh alors d'autres codes advvice que
+1:23:181 heure, 23 minutes et 18 secondesvous pouvez utiliser comme par exemple alors on a parlé de before after ça vous savez B ça
+1:23:261 heure, 23 minutes et 26 secondesvous le savez vous le connaissez il y a after vous savez ce que c'est
+1:23:341 heure, 23 minutes et 34 secondesafter vous avez également il y a after returning donc ça c'est après euh le c'est after il peut s'appliquer aux
+1:23:421 heure, 23 minutes et 42 secondesméthodes void comme des méthodes qui retournent des résultats alors que after retourning c'est uniquement il va s'appliquer aux méthodes qui retourne un
+1:23:501 heure, 23 minutes et 50 secondesun résultat c'estàdire après avoir retourné un résultat donc également il faut regarder sa syntaxe euh il y a également euh
+1:23:581 heure, 23 minutes et 58 secondeseuh les euh il y a également quelque chose qui
+1:24:071 heure, 24 minutes et 7 secondesconcerne les exceptions euh after trin voilà alors ça si vous voulez créer un
+1:24:151 heure, 24 minutes et 15 secondeshandler d'exception vous déclarez par exemple ici l'exception e et ici vous dites par exemple il faut mettre bien
+1:24:231 heure, 24 minutes et 23 secondessûr euh execution euh euh vous en fait il y a une syntaxe que vous allez regarder euh dans laquelle vous dites par exemple euh quand vous avez fait un
+1:24:321 heure, 24 minutes et 32 secondesun TR exception il va tout simplement l'aspect il va intercepter le le l'exception vous
+1:24:391 heure, 24 minutes et 39 secondesm'entendez il y a une coupure de de connexion dans l'autre machine oui ok ça marche ok très bien alors ici donc euh
+1:24:471 heure, 24 minutes et 47 secondesafter euh TRN c'est c'est comme si vous dites par exemple vous remarquez ici par exemple nous avons fait un try catch
+1:24:541 heure, 24 minutes et 54 secondesmais TR c'est des codes techniques mais si vous voulez que l'aspect se charge de de faire les catch vous voulez traiter
+1:25:021 heure, 25 minutes et 2 secondesles exception bon ça c'est vous avez une idée donc vous regardez comment utiliser donc after thin vous récupérez
+1:25:101 heure, 25 minutes et 10 secondesl'exception et vous pouvez traiter l'exception et comme ça ça vous évite d'écrire du tratch dans votre application donc après après avoir
+1:25:171 heure, 25 minutes et 17 secondesgénéré une exception donc à chaque fois que vous êtes TR cet aspect là il intercepte OK
+1:25:261 heure, 25 minutes et 26 secondeset voilà donc ça c'est le en quelque sorte ça c'est notre application
+1:25:331 heure, 25 minutes et 33 secondesmaintenant qu' est utilisé nous avons de aspects alors si vous regardez dans l'architecture de votre application vous
+1:25:411 heure, 25 minutes et 41 secondesallez trouver finalement que y a le premier aspect le deè aspect de ASP qui V s'intercaler le prier c'est donc
+1:25:481 heure, 25 minutes et 48 secondesd'ailleurs si vous remarquez ici dans l'exécution de l'application
+1:25:561 heure, 25 minutes et 56 secondesvous marquez tout à l'heure c'était proxy 7 je me rappelle pas maintenant c'est proxy 21 mais bon savez à chaque fois que vous
+1:26:041 heure, 26 minutes et 4 secondesexécutez là c'est proxy 21 c'està-dire
+1:26:121 heure, 26 minutes et 12 secondesc'estàd c'est un peu le premier proxy qui va intercepter quand vous appelez la
+1:26:191 heure, 26 minutes et 19 secondesméthode de votre application quand vous appelez la méthode ici process vous êtes en train d'appeler
+1:26:281 heure, 26 minutes et 28 secondesla méthode donc process qui va être intercepté par l'aspect par exemple la sécurité il va faire son travail et
+1:26:351 heure, 26 minutes et 35 secondesaprès il laisse passer vers l'aspect de journalisation il fait son travail pour que la méthode arrive vers l'opération
+1:26:421 heure, 26 minutes et 42 secondesde de de de la classe métier implémentation voilà alors je pense que
+1:26:481 heure, 26 minutes et 48 secondesj'ai j'ai en fait parlé de l'essentiel je devrais m'arrêter à ce niveau-là
+1:26:551 heure, 26 minutes et 55 secondesje pense que ça peut suffire alors comme je disais le tout à l'heure si vous voulez pas faire ce c'estàdire bon ça
+1:27:031 heure, 27 minutes et 3 secondesc'est une affaire de Spring parce que vous m'z quand même posé la question vous pouvez créer ici une classe une
+1:27:101 heure, 27 minutes et 10 secondesclasse que vous allez appeler my config qui utilise l'annotation
+1:27:211 heure, 27 minutes et 21 secondesconfiguration et dans laquelle vous ajoutez cette annotation component scan
+1:27:321 heure, 27 minutes et 32 secondesici voilà et là au lieu d'utiliser application. class vous pouvez utiliser
+1:27:381 heure, 27 minutes et 38 secondesmyconfig. class VO là si vous voulez c'est la même chose c'est juste je me rappelle pas que c'est c'est qui qui m'a
+1:27:471 heure, 27 minutes et 47 secondesposé la question tout à l'heure de c'est ça c'est ça im im c'est im
+1:27:591 heure, 27 minutes et 59 secondesoui oui ouis alors et c'est donc voilà alors si vous exécutez donc vous voyez ça marche
+1:28:061 heure, 28 minutes et 6 secondeségalement il y a pas de problème alors maintenant ça c'est encore mieux parce que là vous pouvez comment créer là vous êtes plutôt donc
+1:28:151 heure, 28 minutes et 15 secondesvous rapprochez un petit peu de en fait de l'architecture de Spring boot parce qu'en fait spring boot vous avez quelque
+1:28:221 heure, 28 minutes et 22 secondeschose euh qui c'està-dire vous faites plus attention à ce genre de chos mais vous devrez savoir que quand vous faites
+1:28:301 heure, 28 minutes et 30 secondesdu Spring on va dire classique comme ça vous pouvez même vous-même bien
+1:28:361 heure, 28 minutes et 36 secondessûr c'estàdire monter votre architecture alors sauf que bien sûr spring boot c'est c'est très fort parce
+1:28:441 heure, 28 minutes et 44 secondesqu'en fait il va faire l'autoconfiguration il y a pas mal de choses qu'il fait au démarrage de l'application donc l'objectif ce n'est
+1:28:501 heure, 28 minutes et 50 secondespas de de reprendre ça mais je suppose que maintenant si vous êtes dans un projet vous pouvez créer un projet spring boot directement et vous
+1:28:591 heure, 28 minutes et 59 secondesfaites le même travail dans Spring boot vous créez vos aspects vous créez donc c'est-à-dire d'ailleurs c'est c'est un
+1:29:071 heure, 29 minutes et 7 secondespeu le ce que je vais vous demander dans la pratique c'est de créer une application voilà une application web
+1:29:141 heure, 29 minutes et 14 secondescarrément une petite application web avec Spring spring boot et cetera et après vous ajoutez donc des aspects à
+1:29:231 heure, 29 minutes et 23 secondesvotre application pour par exemple faire le le cryptage pour je sais pas par exemple il y a des
+1:29:311 heure, 29 minutes et 31 secondesopérations qui sont très très pratiques dans le c'est que par exemple ici je peux par exemple dire bon j'ai des
+1:29:381 heure, 29 minutes et 38 secondesparamètres ici j'ai une méthode qui reçoit des des paramètres et après je
+1:29:461 heure, 29 minutes et 46 secondesvais utiliser par exemple une annotation encryption par exemple c'est
+1:29:541 heure, 29 minutes et 54 secondespour dire tout simplement que euh en principe euh c'est pour crypter décrypter c'est un aspect qui va se
+1:30:021 heure, 30 minutes et 2 secondescharger que quand je transmets des paramètres avant qu'il soit envoyé vers la base de données je voudrais qu'il soit crypté dans la base de données donc
+1:30:091 heure, 30 minutes et 9 secondesça c'est l'aspect il peut faire cette opérationl il prend les paramètres par exemple vous dites je veux ajouter un utilisateur et vous voulez que le euh il
+1:30:181 heure, 30 minutes et 18 secondesil y a des attributs de de l'utilisateur il y a des attributs quelconques de l'utilisateur sur
+1:30:251 heure, 30 minutes et 25 secondeslequel vous pouvez ajouter ça peut être intéressant de dire par exemple vous avez la méthode save
+1:30:351 heure, 30 minutes et 35 secondesuser save j'ai un objet user u par exemple et vous créez la classe
+1:30:451 heure, 30 minutes et 45 secondesuser et dans la classe user vous avez par exemple vos attributs Lang
+1:30:521 heure, 30 minutes et 52 secondesID et vous avez par exemple string
+1:30:591 heure, 30 minutes et 59 secondesusername par exemple vous avez string voilà la carte d'identité
+1:31:071 heure, 31 minutes et 7 secondesnationale par exemple et après vous dites par exemple vous créez une
+1:31:131 heure, 31 minutes et 13 secondesannotation crypte là enryp encrypte je sais pas quoi c'est-à-dire ici c'est une
+1:31:201 heure, 31 minutes et 20 secondesmanière de dire que quand quand quand je demande d'enregistrer un user je voudrais que ce CEN soit crypté avant qu'il soit envoyé vers la base de
+1:31:281 heure, 31 minutes et 28 secondesdonnées par exemple bon ça c'est des choses que vous pouvez faire la même chose quand vous récupérez le résultat vous utilisez une autre annotation
+1:31:351 heure, 31 minutes et 35 secondesdecrypt qui permet de de faire la le c'est-à-dire le euh voilà donc le décryptage
+1:31:441 heure, 31 minutes et 44 secondeseuh euh vous créez des caches vous créez plein plein plein de choses euh je peux même vous dire amuse amusez-vous bien à
+1:31:531 heure, 31 minutes et 53 secondesun petit peu pe profiter vraiment de c'est-à-dire de cette de cette TTO de cette possibilités qui sont offertes par Spring AOP spring d'une manière générale
+1:32:021 heure, 32 minutes et 2 secondeset de la programmation orientée aspect de c'est-à-dire qui est très très très utile pour implémenter des solutions qui
+1:32:121 heure, 32 minutes et 12 secondessont beaucoup plus efficaces donc on est en train de faire un cours sur les design pattern mais pour implémenter de des solutions basées sur des patterns
+1:32:201 heure, 32 minutes et 20 secondesl'utilisation de la programmation orientée ASP donc ça offre un mécanisme très très puissant et très pratique pour pouvoir intégrer pas mal de de de design
+1:32:281 heure, 32 minutes et 28 secondespattern particulièrement le le pattern proxy dans votre application alors ça bien sûr pour le
+1:32:361 heure, 32 minutes et 36 secondesmoment je vais pas le faire est-ce que vous avez des questions alors sinon on va je vais m'arrêter à ce
+1:32:441 heure, 32 minutes et 44 secondesniveaulà et le le reste le reste du temps je vous laisse un peu pratiquez vous- même ces exemples
+1:32:541 heure, 32 minutes et 54 secondesoui oui un aspect à une méthode ou par exemple à une méthode on doit on doit
+1:33:031 heure, 33 minutes et 3 secondeschanger le pour ajouter les annotations vous reprenez votre question j'ai pas bien entendu vas-y si on veut greffer un aspect une
+1:33:111 heure, 33 minutes et 11 secondesMée oui on a le coup de source de notre application on greffer un aspect oui si on veut si on veut faire ça on
+1:33:201 heure, 33 minutes et 20 secondesdoit ajouter une annotation oui oui donc on est obligé de changer le coup de source non mais comme je vous
+1:33:291 heure, 33 minutes et 29 secondesdisais bon an d'abord je vous ai montré toutes les les les possibilités d'accord euh c'est-à-dire toutes les possibilités
+1:33:361 heure, 33 minutes et 36 secondeseuh c'est-à-dire soit vous vous passez via des annotations ou si vous voulez pas passer via des annotations vous n'êtes pas obligé de passer via des
+1:33:441 heure, 33 minutes et 44 secondesannotations mais par contre quand vous utilisez les annotations le le le mécanisme c'est que vous créez un aspect c'est encore mieux vous créez un aspect
+1:33:521 heure, 33 minutes et 52 secondesvous dites cet aspect là il va être appliqué que pour les méthodes qui qui utilise l'annotation alors ça veut dire
+1:33:591 heure, 33 minutes et 59 secondesque au moment du développement c'est-à-dire ici le développeur au niveau de son code source bien sûr et il a besoin donc de il a besoin au moment
+1:34:081 heure, 34 minutes et 8 secondesde de la programmation de dire ici je vais appliquer l'aspect ou pas c'est ce que vous faites avec Spring donc vous utilisez les annotations si vous voulez
+1:34:161 heure, 34 minutes et 16 secondesappliquer un aspect mais bien sûr si vous vous c'est-à-dire si vous vous n'avez pas le code source vous voulez pas toucher le code source vous vouz
+1:34:231 heure, 34 minutes et 23 secondesvoulez appliquer un aspect pour une application qui est déjà développée et cetera donc ça c'est autre chose dans ce cas-là vous n'allez pas utiliser les annotations parce que sinon vous allez
+1:34:321 heure, 34 minutes et 32 secondesobliger le programmeur à à à en fait à redécorer donc son application avec les les annotations et dans ce cas-là vous
+1:34:391 heure, 34 minutes et 39 secondesutilisez autres d'autres mécanismes vous pouvez passer via aspect j vous pouvez utiliser spring op mais au lieu d'utiliser les annotations vous pouvez
+1:34:481 heure, 34 minutes et 48 secondescbler directement le package et les méthodes que vous voulez et vous l'appliquez il y a pas de problème donc d'ailleurs c'est la raison pour laquelle je vous ai montré ici euh ici bon là
+1:34:571 heure, 34 minutes et 57 secondesaujourd'hui donc je me suis basé sur que des annotations mais au lieu d'utiliser les annotation ici donc comme je disais donc je peux bien utiliser euh
+1:35:061 heure, 35 minutes et 6 secondesici execution bon après vous dites directement je m'intéresse que à une
+1:35:141 heure, 35 minutes et 14 secondesméthode bon vous utilisez bon je m'intéresse à toutes les méthodes qui se trouve dans le package ma point point alors là point point
+1:35:221 heure, 35 minutes et 22 secondesc'est-à-dire et après point point N7 point point point quel que soient les
+1:35:321 heure, 35 minutes et 32 secondesméthodes quel que soient les classes ça c'est les classesite quel que soi les
+1:35:391 heure, 35 minutes et 39 secondesméthodes et quels que soient les paramètres par exemple voilà ça vous pouvez le faire
+1:35:481 heure, 35 minutes et 48 secondesc'est dans ce CASL votre aspect vous n'avez pas besoin de d'annotation ici vous n'avez pas besoin donc vous
+1:35:571 heure, 35 minutes et 57 secondesexécutez donc ça marche il a pas de souci c'est bon
+1:36:051 heure, 36 minutes et 5 secondesoui c'est bon alors aujourd'hui ce ce petit symbole je sais pas pourquoi ça marche
+1:36:141 heure, 36 minutes et 14 secondespas parce que juste quand vous allez faire votre TP normalement quand vous vous avez ici ce marqueur quand vous cliquez dessus donc il va vous ramener
+1:36:221 heure, 36 minutes et 22 secondesvers il vous dit voilà là les méthodes qui sont concerné par l'aspect ici
+1:36:281 heure, 36 minutes et 28 secondesnon parfait c'est c'est clair c'est très bien alors
+1:36:351 heure, 36 minutes et 35 secondesvoilà je vais arrêter

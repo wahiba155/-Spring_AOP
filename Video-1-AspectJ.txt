@@ -1,0 +1,437 @@
+0:066 secondesalors la dernière fois donc nous avons fait un cours concernant l'approche orientée aspect bon nous avons présenté les les concepts de base concernant
+0:1515 secondesl'approche orientée aspect donc bien sûr donc il faut juste noter que l'dit principal c'est
+0:2424 secondesque l'approche orienté aspect donc a été créé principalement c'est pour donc séparer les différents aspects de d'une application c'est séparer le le les
+0:3333 secondesaspects fonctionnels c'est-à-dire le code métier des aspects techniques et du coup donc il est bien possible d'ajouter de nouvelles
+0:4141 secondesfonctionnalités de greffer des fonctionnalités techniques euh voir parfois métier à des applications sans
+0:4848 secondesavoir besoin de changer le code source donc parce qu'en fait on pense toujours à c'est-à-dire à la meilleure façon de de créer le le logiciel nous avons vu
+0:5656 secondesquelques desaines patterns qu'il faut utiliser pour pouvoir donc prendre en considération un certain nombre de critères euh mais il faut
+1:041 minute et 4 secondeségalement dans toute cet écosystème de design pattern ben tout simplement nous avons vu un pattern proxy et justement
+1:111 minute et 11 secondeseuh pour mettre en place des proxy donc l'un des moyen c'est justement de d'utiliser donc l'approche
+1:201 minute et 20 secondesorientée aspect al en fait pour l'orienté aspect donc il faut rappeler que en fait il y a deux euh pour faire de l'orienté aspect vous avez besoin
+1:291 minute et 29 secondesd'utiliser ce qu'on on appelle un tisseur d'aspect et que nous avons dit qu'en fait il y a il y a deux types de de de tisseur d'aspect il y a les
+1:371 minute et 37 secondestisseurs d'aspect qui qui font le tissage au moment de la compilation c'est-à-dire c'est enrichir le bte code
+1:451 minute et 45 secondespar des aspect technique euh et il y a des des des framework qui permettent de faire le tissage au moment de
+1:511 minute et 51 secondesl'exécution euh donc ça c'est euh c'est-à-dire c'est en fait grâce à des des des proxies qui vont être euh en
+2:002 minutesplace dans au moment de l'exécution euh donc on arrive à à faire c'est-à-dire à à mettre en œuvre donc cet approchche
+2:082 minutes et 8 secondescette approche orientée àp alors en fait le donc le donc le nous avons également parler
+2:162 minutes et 16 secondesdes concepts fondamentaux de de l'orienté aspect euh principalement euh donc nous avons vu euh donc les ce que
+2:242 minutes et 24 secondesc'est les point 4 les joint point point 4 les whel card euh également le le code
+2:312 minutes et 31 secondesadvice et le mécanisme d'introduction donc ça c'est les cinq concepts fondamentaux de l'approche orientée aspect bon il était question maintenant
+2:392 minutes et 39 secondesde de faire une une mise en œuvre euh donc nous allons voir aujourd'hui donc comment mettre en œuvre comment implémenter donc l'approche orientée
+2:472 minutes et 47 secondesaspect en utilisant euh les deux framework qui sont assez connus euh dans le domande de dans le monde de de du
+2:552 minutes et 55 secondeslangage Java J2E euh donc d'abord c'est euh il y a aspect j donc c'est un c'est
+3:023 minutes et 2 secondesaspect j donc c'est un framework qui est pratiquement le premier framework qui a été créé dans dans le domaine de
+3:093 minutes et 9 secondesl'orienté aspect on peut même dire que leaspect j il est lié même à l'histoire de l'AOP parce qu'en fait donc c'est le
+3:183 minutes et 18 secondespremier framework qui a été créé pour mettre en uvre cette approche donc aspect j donc c'est un framework qui permet de faire le tissage au moment de
+3:263 minutes et 26 secondesla compilation donc c'est ce que nous allons essayer donc de voir et et après on va voir également le cas de Spring qui est très important parce qu'on travaille beaucoup avec Spring dans les
+3:353 minutes et 35 secondesapplications et les entreprises utilisent beaucoup spring pour développer leurs applications mais il se trouve que spring op c'est quelque chose qui fait partie de c'est c'est-à-dire du
+3:443 minutes et 44 secondesnoyau de de Spring donc également il faut le connaître il faut savoir comment l'exploiter parfois dans des des applications alors donc pour pouvoir
+3:533 minutes et 53 secondesmettre en œuvre pour pouvoir mettre en œuvre donc le l'approche orientée aspect donc des IDE que vous utilisez alors si
+4:024 minutes et 2 secondesvous travaillez avec avec Eclipse il y a un plugin donc aspect j que vous pouvez installer qui est complet parce que
+4:104 minutes et 10 secondesc'est d'ailleurs c'était le premier le premier plugin qui a été créé donc pour pouvoir faciliter le développement des
+4:184 minutes et 18 secondesapplications basées sur aspect jeep l'orienté aspect alors donc je viens de dire que en fait pour donc pour mettre
+4:274 minutes et 27 secondesen œuvre euh donc la pour utiliser donc aspect j dans sur intellig donc vous avez un certain nombre de plugin que que
+4:364 minutes et 36 secondesvous pouvez installer donc principalement aspect j vous allez les trouver sur Marketplace il y a aspect
+4:434 minutes et 43 secondesgweaver qu'il faut installer et vous allez trouver forcément aspect J et spring op qui sont déjà installés donc
+4:514 minutes et 51 secondesil faut vérifier ça si vous avez la version en principe ultimate donc vous trouverez que les plugins sont déjà
+4:584 minutes et 58 secondesinstallés alors ensuite donc vous avez besoin de en fait de du Tisseur
+5:055 minutes et 5 secondesd'aspect alors pour donc le tissur d'aspect vous pouvez comme je disais le le le chercher
+5:125 minutes et 12 secondesfacilement donc vous utilisez donc c'est aspect JRT runtime voilà
+5:205 minutes et 20 secondesdownload et vous pouvez retrouver donc sur le site de Eclipse vous pouvez trouver sur le site
+5:275 minutes et 27 secondesdeclipse donc vous pouvez le le J vous pouvez le télécharger par exemple ici je prends la version
+5:355 minutes et 35 secondes1.6.9 la dernière donc ici alors voilà vous pouvez donc
+5:425 minutes et 42 secondestélécharger le la version ici stable la version
+5:485 minutes et 48 secondes1.6.9 22 juillet 2020 donc ça c'est le le fichier aspect.jar
+5:555 minutes et 55 secondesvoilà pouvez le télécharger alors pouvez chercher un
+6:036 minutes et 3 secondesautre site mirroir le site par défaut toujours il y
+6:106 minutes et 10 secondesa de la charge donc c'est c'est plus c'est plus c'est plus rapide de le chercher
+6:206 minutes et 20 secondesailleurs al en fait c'est un c'est un ja que vous avez ici euh que vous allez
+6:276 minutes et 27 secondesprendre et que vous allez euh exécuter parce que c'est une archive qui va qui va permettre de voilà je le mets par
+6:366 minutes et 36 secondesexemple sur alors je le mets dans
+6:446 minutes et 44 secondestools contrôle V et après vous pouvez l'exécuter directement c'est un genre exécutable et il va vous permettre
+6:536 minutes et 53 secondesd'extraire euh d'extraire si vous voulez les les les l'ensemble déjà
+7:007 minutesnext alors il vous demande où se trouve le GDK euh bon gre ou le GDK de de votre
+7:097 minutes et 9 secondesvotre machine alors pour moi donc le GDK j'utilise java 8 donc forcément il est dans euh donc il est dans programme
+7:187 minutes et 18 secondesfiles et cetera bon vous pouvez le chercher rapidement alors GDK bon cette étape là n'est pas très très importante
+7:277 minutes et 27 secondesmais en tout cas ce jour il faut savoir quel GDK que vous utilisez donc ici j'utilise gdk8 par exemple voilà donc je peux spécifier mon
+7:367 minutes et 36 secondeschemin next et là il va le mettre quelque part alors ici donc je le mets dans D de point euh
+7:457 minutes et 45 secondesaspect d de point par exemple aspect j 9
+7:517 minutes et 51 secondes1.9..6 par exemple installe bon il va il va faire l'extraction bon de toute façon dans
+7:597 minutes et 59 secondescette histoire là il va que j'ai besoin uniquement de surtout de d'un fichier pjab c'est le tisseur d'aspect donc en
+8:068 minutes et 6 secondesfait il y a trois genre que vous allez avoir en principe cette opération se fait
+8:148 minutes et 14 secondesrapidement et vous allez trouver donc le dossier qui est créé là donc c'est aspect g1.9.6 et dans lequel vous allez trouver
+8:228 minutes et 22 secondesle dossier lib et vous allez trouver donc ces fichiers là dont on aura besoin voilà ils sont là bref alors donc je reviens vers mon mon
+8:308 minutes et 30 secondesIDE alors maintenant je vais créer un un projet alors soit donc vous créez un projet Java un projet men donc je
+8:388 minutes et 38 secondespréfère que vous travaillez toujours avec des projets mevenen alors je vais créer un projet men
+8:448 minutes et 44 secondesproject que je vais appeler donc inset
+8:528 minutes et 52 secondesAOP donc org.sid donc pour le groupe ID next finish
+9:019 minutes et 1 secondevoilà new project c'est un simple projet maven ça peut être même un projet Java simple
+9:089 minutes et 8 secondessi pas de problème alors donc dans un projet
+9:159 minutes et 15 secondesquelconque Java que ça soit un projet mvou pas maintenant nous avons besoin de faire l'orienté àpay alors dans cette
+9:229 minutes et 22 secondesapplication là euh ben tout simplement je vais d'abord configurer l'environnement c'est-à-dire que dans
+9:299 minutes et 29 secondesmon environnement j'ai besoin d'abord de de d'ajouter le genre à mon projet donc
+9:379 minutes et 37 secondesdonc project structor la structure de mon projet vous avez libraries et vous pouvez ajouter une librairie alors cette
+9:469 minutes et 46 secondeslibrairie là donc vous pouvez laajetter donc soit vous pouvez l'ajetter comme ça bon si c'est un projet Java mais comme c'est un projet men vous pouvez
+9:529 minutes et 52 secondesl'ajetter en tant que dépendance alors cette dépendance là c'est donc vous pouvez le faire soit comme ça donc c'est une librairie Java et vous cherchez dans
+10:0110 minutes et 1 secondele dossier que vous avez extrait si c'est un projet Java vous pouvez le faire comme ça donc vous avez le dossier il est là il est là donc je vais
+10:1010 minutes et 10 secondeschercher c'est aspect JRT runtime donc ça c'est cette li là dont on aura besoin alors il faudrait
+10:1910 minutes et 19 secondesl'ajouter alors une fois qu'il est ajouté ben tout simplement ça veut dire que vous avez donc le run time vous l'avez dans le le vous avez dans le le
+10:2810 minutes et 28 secondesclassp du projet donc ça vous pouvez le faire euh comme ça comme vous pouvez le faire en passant par en passant par
+10:3710 minutes et 37 secondesMaven alors donc du moment que nous avons un projet maven donc je vais annuler et je vais le placer directement
+10:4510 minutes et 45 secondesla dépendance je vais la placer sur ici Maven alors je vais chercher donc le les dépendances et vous pouvez chercher donc
+10:5310 minutes et 53 secondesla dépendance Maven qui permet de vous ramener ce ce ce aspect aspect j RT euh
+11:0311 minutes et 3 secondesMaven deppendency et vous allez le trouver rapidement alors je prends la version
+11:1111 minutes et 11 secondes1.9.6 ici donc vous avez la dépendance copier et vous la mettez
+11:2011 minutes et 20 secondesici c'est parfait alors pour être tranquille donc vous dans les propriétés vous spécifies quand même que vous
+11:2811 minutes et 28 secondesutilisez JAV 8 ici properties donc Maven
+11:3611 minutes et 36 secondescompiler point source c'est
+11:4211 minutes et 42 secondes1.8 et target 1.8 alors ça c'est la la dépendance
+11:5311 minutes et 53 secondesalors enregistrer alors ça c'est donc vous avez donc vous avez euh maintenant vous avez le le en fait aspect g run
+12:0212 minutes et 2 secondestime dans l'environnement vous l'avez ici bon dans le les les Maven vous avez aspect GRT donc vous l'avez dans le votre
+12:1112 minutes et 11 secondesenvironnement alors maintenant euh maintenant je vais commencer à créer une application mais en même temps je vais créer des aspects alors pour créer des
+12:2012 minutes et 20 secondesaspects dans mon projet je vais ajouter la facette aspect j parce qu'il y a un plugin que nous avons installé donc mon
+12:2712 minutes et 27 secondesprojet j'ai besoin de lui ajouter la facette aspect g c'est-à-dire dans City dans Project structure alors ici donc j'ai besoin
+12:3512 minutes et 35 secondesd'aller vers les les facettes alors dans les facettes je vais ajouter la facette aspect j tout
+12:4312 minutes et 43 secondessimplement parce qu'il y a le plugin que vous avez installé il est là euh donc vous spécifiez le projet pour lequel vous voulez ajouter cette facette là et
+12:5212 minutes et 52 secondesvous allez cliquz sur ce ce ad ici et vous il il a besoin d'utiliser donc
+12:5912 minutes et 59 secondesvoilà aspect GRT runtime mais il faut l'ajouter il faut le le spécifier donc comme il est déjà donc on l'a déclarer
+13:0713 minutes et 7 secondesdans Maven nous l'avons ici donc vous allez le trouver après bon ça c'est la configuration qu'il faut faire et après appliquer
+13:1513 minutes et 15 secondesok voilà alors maintenant si vous cherchez dans votre projet si vous cliquez avec le bouton droit vous allez trouver new
+13:2213 minutes et 22 secondesaspect new aspect new aspect en principe dans source new aspect voilà ça si vous avez
+13:3013 minutes et 30 secondesla facette appliqué donc vous avez la possibilité de créer des aspects bref donc ça c'est la configuration du projet est-ce que c'est clair pour cette
+13:3913 minutes et 39 secondespremière partie oui monsieur c'est clair ok alors donc
+13:4713 minutes et 47 secondesmaintenant on va créer une simple application Java bon application une simple application Java donc pour faire un premier test et après on va créer un
+13:5613 minutes et 56 secondesexemple d'application alors une application Java que je vais mettre dans le package
+14:0114 minutes et 1 secondetest package package test alors je vais déplacer la classe
+14:1214 minutes et 12 secondesdans le package dans laquelle je vais tout simplement j'aier la méthode main et je vais afficher un simple message donc
+14:2014 minutes et 20 secondesmessage from application main application voil bon ça
+14:3014 minutes et 30 secondesc'est une simple application si vous l'exécutez de nature donc vous attendez tout simplement à l'affichage d'un simple message parce que ici vous avez
+14:3714 minutes et 37 secondesécrit du code alors donc ça c'est rien de spécial alors maintenant ce que je vais faire je vais crer donc un aspect qui va se
+14:4714 minutes et 47 secondesgreffer à l'application donc je vais dire tout simplement auseur d'aspect c'est avant
+14:5414 minutes et 54 secondesla méthode Main avant la méthode je veux exécuter quelque chose donc ici donc le message s'affiche donc
+15:0215 minutes et 2 secondesje vais lui dire avant la méthode Main je vais exécuter je vais exécuter le alors il y a un petit souci qu'est-ce qui se
+15:1115 minutes et 11 secondespasse alors c'est bien men compil source target donc là pas de problème je vais juste mettre à jour ça parce que j'ai vu
+15:2115 minutes et 21 secondesquelques warning voilà alors donc ici je vais je vais créer un ur d'aspect
+15:2915 minutes et 29 secondesplutôt un aspect pour dire tout simplement à l'application pour dire avant l'exécution de la méthode Main je vais faire quelque chose et après
+15:3715 minutes et 37 secondesl'exécution de la méthode Main je vais faire autre chose c'est-à-dire je vais mettre en place un aspect alors pour
+15:4315 minutes et 43 secondescréer un aspect donc je vais créer new aspect en fait pour créer un aspect avec aspect j donc vous avez deux syntaxes il
+15:5115 minutes et 51 secondesy a ce qu'on appelle la syntaxe aspect j c'était l'ancienne c'est comme ça qu'elle a été créé et la deuxième syntaxe c'est la la sytaxe classe
+15:5915 minutes et 59 secondesc'estàdire vous créez une classe avec la nototation aspect je vais faire les deux je vais vous montrer d'abord la syntaxe aspect J et après je vais créer un
+16:0716 minutes et 7 secondesdeuxième aspect en utilisant la syntaxe classe donc tout ça je je vais le mettre dans le package aspect et l'aspect je
+16:1416 minutes et 14 secondesvais l'appeler first aspect alors ça c'est voyez donc la syntaxe aspect j ça c'estcrit comme ça
+16:2216 minutes et 22 secondesc'est pas une classe donc public aspect first aspect alors dans l'aspect on va créer maintenant les points 4 alors pour
+16:3116 minutes et 31 secondescréer un point 4 vous utilisez le le mot clé point 4 donc point 4 le point 4 on va lui donner un nom par
+16:3916 minutes et 39 secondesexemple pc141 donc ça s'écrit comme ça de points et on va utiliser donc les WHC dont
+16:4716 minutes et 47 secondesj'avais parlé la dernière fois dans lequel on va écrire donc une syntaxe de aspect G qui va permettre à aspect g
+16:5516 minutes et 55 secondesWeaver de de de cibler c'està-dire méthodes les les classes les méthodes les packages qu'il faut qui sont visé
+17:0217 minutes et 2 secondespar cet aspect alors donc nous avons dit que en fait il y a des événements qui peuvent être utilisés de type par exemple execution je peux utiliser
+17:1117 minutes et 11 secondesexecution je peux utiliser call on en a parlé la dernière fois c'est-à-dire au moment de l'exécution euh donc au moment
+17:1917 minutes et 19 secondesde l'exécution de je vais toutes les méthodes le type de retour c'est étoile c'est-à-dire quel que soit le type
+17:2617 minutes et 26 secondesretourné qui se trouve dans le package je teste pour le moment ici j'ai tout simplement la la classe Application qui
+17:3417 minutes et 34 secondesse trouve dans Test la classe s'appelle application alors je peux mettre étoile la méthode qui m'intéresse c'est
+17:4117 minutes et 41 secondesmain et si vous voulez donc je peux mettre point point c'est-àdire quels que soi les paramètres ou tout simplement je
+17:4917 minutes et 49 secondespeux mettre la signature de la méthode alors ici donc vous venez de créer tout simplement un ce qu'on appelle un point4
+17:5517 minutes et 55 secondesen fait un point4 c'est permet de de faire c'est une c'est une description de
+18:0318 minutes et 3 secondesl'ensemble des joint point qui vont être visé pour notamment pour
+18:0918 minutes et 9 secondesinsérer un aspect s forme de code advice alors ici donc ça c'est le point 4 qui est exprimé alors maintenant on va créer
+18:1718 minutes et 17 secondesnotre les codes advice alors pour créer les codes advice donc on va utiliser
+18:2318 minutes et 23 secondesdonc after ou bien before donc after before par exemple
+18:3318 minutes et 33 secondesB b.4
+18:4418 minutes et 44 secondesPC1 alors B alors
+18:5018 minutes et 50 secondesattendez alors before alors la syntaxe aspect j parce qu'en fait à un moment
+18:5718 minutes et 57 secondesdonné je j'utilise beaucoup la syntaxe classe alors qu'est-ce que qu'est-ce que qu'est-ce que je dois faire je pense
+19:0719 minutes et 7 secondesquelque chose ici voilà voilà before d'abord et après on met les parenthèses
+19:1319 minutes et 13 secondesvoilà alors donc ici on va utiliser donc before entre parenthèses de.
+19:2119 minutes et 21 secondesPC1 alors voilà ça c'est le code advice alors code advice c'est-à-dire quand vous utilisez bforce c'estàdire avant
+19:3019 minutes et 30 secondeségalement on va utiliser un autre code advice after PC1 toujours c'est le même code
+19:4019 minutes et 40 secondesplutôt le 4 alors donc le point 4 PC1 c'est bien ça voilà c'est c'est la cible
+19:4819 minutes et 48 secondespour nous c'est la méthode Main de la classe Application be par exemple je vais afficher un message par exemple
+19:5719 minutes et 57 secondesbefore before main from
+20:0820 minutes et 8 secondesaspect aspect j
+20:1620 minutes et 16 secondessyntax from aspect ça c'est
+20:2220 minutes et 22 secondesl'aspect aspect j syntaxe on va créer un autre aspect
+20:2920 minutes et 29 secondesdonc ça c'est le message je vais afficher bon ça c'est le
+20:3920 minutes et 39 secondesavant et je fais la même chose ici j'affiche un message after alors vous voyez bien que je suppose que l'application est déjà créée
+20:4720 minutes et 47 secondesla méthode Main est déjà créée maintenant je veux la changer sans modifier le code source donc là je suis en train de créer l'aspect c'est technique et je vais insérer par exemple
+20:5620 minutes et 56 secondesici je vais utiliser after je vais afficher un message after alors maintenant si si en fait vous vous
+21:0521 minutes et 5 secondesenregistrez logiquement si vous compilez ça c'est très important si vous compilez avec aspect j avec le tiseur d'aspect B
+21:1421 minutes et 14 secondesautomatiquement il va il va en fait faire le tissage c'est-à-dire dès qu'il détecte un aspect il va regarder le
+21:2221 minutes et 22 secondespoint 4 il va chercher dans l'application bah il trouve la méthode Main il il est là et dans le by code
+21:2921 minutes et 29 secondesavant la méthode Main avant l'exécution c'est-à-dire avant l'exécution de la méthode Main ben il insère il va insérer
+21:3621 minutes et 36 secondesce code là il va le le l'insérer et après l'exécution il va également insérer ce code alors mais sauf que si
+21:4421 minutes et 44 secondesvous exécutez ici donc vous allez voir bien sûr que ça va pas marcher dans un premier temps si vous exécutez vous aurez toujours le même
+21:5121 minutes et 51 secondesmessage logiquement moi c'est si j'ai configuré des choses voilà voyez donc ça marche pas pourquoi parce que maintenant
+21:5921 minutes et 59 secondesil va falloir indiquer à l'IDE de compiler avec aspect aspect g weer avec
+22:0622 minutes et 6 secondesle tisseur d'aspect alors pour cela pour le faire donc ça se passe dans File setting et vous allez vers donc le le
+22:1622 minutes et 16 secondesbuild execution deployment et après compiler alors dans compiler vous trouvez Java compiler alors voyez
+22:2322 minutes et 23 secondesquelque chose de très important euh ici vous allez trouver compilateur ici c'est javaac c'est pour le moment on est en train de compiler avec Java compiler du
+22:3222 minutes et 32 secondesGDK mais si vous cherchez là vous allez trouver AGC aspect j compiler alors je vais spécifier c'est-à-dire dans mon
+22:4022 minutes et 40 secondesprojet je suis en train de de de de dire tout simplement compile-moi l'application avec aspect g compiler
+22:4822 minutes et 48 secondesdonc c'est-à-dire maintenant je suis en train de d'utiliser un tisseur d'aspect au moment de la compilation c'est la même chose que avec l'embbo d'ailleurs
+22:5622 minutes et 56 secondessi vous remarquez dans les projets vous avez l'EMBO si vous allez ici dans Java compiler vous allez trouver ici
+23:0323 minutes et 3 secondesl'embbo une petite copie à nouveau vous m'entendez
+23:1123 minutes et 11 secondesoui monsieur ok très bien alors donc d'ailleurs c'est ce que vous allez remarquer quand vous travaillez avec l'EMBO vous allez avoir la la même la
+23:2023 minutes et 20 secondesmême disposition vous trouvez ici donc c'est vous compiler avec l'ombo parce que lui-même l'ombo il ajoute les gters et setters dans votre application alors
+23:2823 minutes et 28 secondesen tout cas donc ça c'est important une fois que vous avez spécifié dans votre environnement comme quoi vous compilez avec aspect j alors c ligne de commande
+23:3623 minutes et 36 secondesgénéralement on utilisit donc Java C compiler et on utilise Java agent avec l'option Java agent on lui spécifie dans
+23:4523 minutes et 45 secondesle chemin c'est-à-dire à aspect g Weaver c'est-à-dire vous dites compilateur quand je compile utilise aspect g pour
+23:5423 minutes et 54 secondesvisiter le code et pour pouvoir interpréter les aspect et à ce titre là il va enrichir donc le le le le by code
+24:0324 minutes et 3 secondesde l'application alors ça c'est ce qu'il faut faire ok alors quand vous spécifiez aspect j compiler ben il vous demande où
+24:1224 minutes et 12 secondesse trouve aspect g tool Weaver c'està-dire aspect g euh le le le tisseur d'aspect alors maintenant c'est la raison pour laquelle nous avons
+24:1924 minutes et 19 secondestéléchargé tout à l'heure euh dans D nous avons euh déjà ce dossier là qui contient euh voilà il est là donc c'est
+24:2824 minutes et 28 secondesaspect g tool donc aspect g tool donc c'est justement c'est ce c'est c'est en fait c'est ça le le tisseur d'aspect c'est le
+24:3624 minutes et 36 secondescompilateur de de d'aspect c'est c'est c'est lui qui qui qui fait ce travail là et après vous appliquez ok alors une
+24:4424 minutes et 44 secondesfois que vous avez donc utilisé donc l'environnement vous compilez avec aspect j maintenant si vous revenez vers l'application vous
+24:5224 minutes et 52 secondesallez exécuter vous allez voir quelque chose qui va changer c'est que quand vous exécutez votre application vous voyez bien votre code source bon il est
+25:0025 minutesce qu'il est alors ici donc je reviens vers l'aspect il faudrait euh faire
+25:0725 minutes et 7 secondesl'enregistrer enregistrer à nouveau et je réexécute
+25:2125 minutes et 21 secondesl'application voilà alors qu'est-ce que vous remarquez c'est que quand vous compilez l'aspect voyez donc l'application exécute mais cette fois-ci
+25:2925 minutes et 29 secondesj'ai bien le message main application que j'ai dans l'application qui n'a pas changé mais par contre vous avez ici un
+25:3625 minutes et 36 secondesmessage before main et vous avez after main qui s'est exécuté donc ça veut dire que nous avons réussi à tisser du code
+25:4625 minutes et 46 secondesvia aspect j dans l'application sans modifier le code source est-ce que c'est clair le principe de
+25:5525 minutes et 55 secondesbase monsieur ok très bien alors ici donc j'ai donc ici first aspect alors quand vous utilisez donc
+26:0426 minutes et 4 secondesici donc voyez donc l'aspect la syntax classique c'est ça alors maintenant après il faudrait apprendre à écrire les
+26:1126 minutes et 11 secondesles les points 4 donc il faut bien décrire parce que il y a beaucoup de d'éléments syntaxiques qu'il faut
+26:1826 minutes et 18 secondescomprendre à ce niveau-là mais également il faut comprendre comment utiliser donc ce qu'on appelle les les codes advice en
+26:2526 minutes et 25 secondesfait le code advice donc vous trouverez chaque code c'est le code qui va être en principe tis dans l'application mais il
+26:3326 minutes et 33 secondesest associé à un événement et l'événement donc ça peut être before ça peut être after mais également ça peut être
+26:4026 minutes et 40 secondesround alors round c'estàdire autour de alors sauf que l'événement autour de c'est un peu
+26:4926 minutes et 49 secondesdifférent c'est très important même parce queound c'està-dire autour d'un point c'està-dire que ici si vous prenez
+26:5626 minutes et 56 secondesles lesound c'est équivalent aux deux si vous voulez c'est-à-dire avant et après hein c'est-à-dire round ça veut dire avant et après mais entre avant et après
+27:0527 minutes et 5 secondesvous avez l'appel à la méthode HM alors ici donc je vais mettre ça en commentaire par
+27:1627 minutes et 16 secondesexemple donc je vais mettre ça en commentaire et je vais me me limiter à and alors ici donc je vais faire before
+27:2427 minutes et 24 secondesje vais afficher le message ici et là j'exécute la méthode exécution
+27:3227 minutes et 32 secondesde de l'opération du point 4 ciblé par le
+27:4027 minutes et 40 secondespoint 4 et je fais after j'affiche le message
+27:4827 minutes et 48 secondesici alors si vous vous compilez ça vous allez remarquer quelque chose c'est que quand vous exécutez l'application
+27:5627 minutes et 56 secondesregardez ce qui va se passer c'est que vous allez voir les messages avant et après mais vous n'allez pas voir le message euh message from main
+28:0728 minutes et 7 secondesici alors ici donc voilà en fait j'ai une une erreur au niveau syntaxe alors en fait round
+28:1728 minutes et 17 secondesdonc c'est c'est si vous voulez il a un type c'est-à-dire il retourne un type ça peut être soit un Voice soit un objet
+28:2428 minutes et 24 secondeseuh soit un objet de type Object ou un type particulier alors si vous exécutez donc
+28:3428 minutes et 34 secondesle l'application vous allez remarquer il y a quelque chose voyez donc vous avez le message be vous avez voyez ça ça
+28:4228 minutes et 42 secondesc'est parfois c'est un compréhensible vous dites vous avez une application logiquement il devrait afficher ce message mais quand vous l'exécutez ben
+28:5128 minutes et 51 secondesje vois pas ce message mais je vois autre chose je vois avant je vois après mais le message ne s'affiche pas alors en fait qu'est-ce qui s qu'est-ce qui
+28:5928 minutes et 59 secondess'est passé ben ce qui s'est passé c'est justement c'est c'est en fait parce qu'il faut il faut pas oublier que en fait aspect
+29:0729 minutes et 7 secondesaspect c'est des c'est des en fait c'est des intercepteurs c'est-à-dire euh je l'ai déjà expliqué ici donc l'idée
+29:1529 minutes et 15 secondesprincipale c'est quoi c'est que vous avez un un aspect alors je
+29:2729 minutes et 27 secondesreviens
+29:3829 minutes et 38 secondesalors je vais créer un un slide qui
+29:5329 minutes et 53 secondesvite donc en fait comme je disais donc le l'idée principale c'est quoi c'est
+29:5929 minutes et 59 secondesque j'ai j'ai mon application j'ai l'application alors pour le moment mon
+30:0630 minutes et 6 secondesapplication contient la méthode Main alors ça c'est une simple application mais qu'est-ce qui exécute la méthode
+30:1430 minutes et 14 secondesMain c'est la JVM alors c'est-à-dire dans la logique
+30:2130 minutes et 21 secondesdes chose c'est que dans le cas normal donc vous avez la GVM fait au démarrage il fait appel à la méthode Main
+30:3030 minutes et 30 secondesça c'est le cas normal alors maintenant du moment que nous avons utilisé un aspect donc notre aspect il va donc il
+30:4030 minutes et 40 secondesva ici donc de donc ici aspect
+30:4830 minutes et 48 secondesaspect donc nous avons dit au début c'est là on intercepte avant
+30:5530 minutes et 55 secondesl'exécution de la méthode M ben tout simplement
+31:0231 minutes et 2 secondesavant voyez donc ici donc là c'est là il va intercepter l'appel à la méthode ici
+31:0931 minutes et 9 secondesdonc vous avez B alors ensuite vous avez l'appel à la
+31:1831 minutes et 18 secondesméthode alors cette opération ça s'appelle proceed l'appel à la méthode la méthode
+31:2731 minutes et 27 secondesva exécuter il retourne un résultat et après vous avez
+31:3631 minutes et 36 secondesafter après et généralement on retourne le résultat alors l'aspè c'est ce que nous avons fait au début nous avons créé
+31:4531 minutes et 45 secondesdonc de de euh de code advice before after mais quand vous utilisez before et
+31:5231 minutes et 52 secondesafter c'est que l'appel à la méthode se fait automatiquement c'est-à-dire cet appel là before il y a le traitement et
+31:5931 minutes et 59 secondesaprès par la suite l'aspect il fait appel à la méthode il retourne le résultat et après on fait after pour exécuter après alors ça c'est c'est
+32:0832 minutes et 8 secondesquand vous utilisez les alors quand vous utilisez round qu'est-ce qui se passe bon ce qui se passe c'est que vous interceptez
+32:1632 minutes et 16 secondesl'appel vous avez vous faites ce qui le c'est faites le traitement que vous voulez avant mais après ça ne se fait
+32:2532 minutes et 25 secondespas automatiquement c'estàd l'appel à la méthode ne se fait pas automatiquement parce que vous vous l'avez intercepté donc si vous voulez que la méthode elle-même soit appelée si vous voulez
+32:3332 minutes et 33 secondesl'ignorer c'est ce qu'on vient de faire donc on a pas appeler donc c'est-à-dire on a carrément cour circuité l'application euh si vous l'ignorez bon il va pas
+32:4332 minutes et 43 secondesl'appeler mais si vous voulez l'appeler il faut le faire explicitement donc c'est justement c'est ce qu'on va faire il ne faut cette opération là c'est-àdire il faut indiquer comme quoi
+32:5132 minutes et 51 secondesj'appelle la méthode c'est-à-dire j'intercepte l'appel mais j'appelle j'appelle la méthode mais tout ça se fait au niveau
+32:5932 minutes et 59 secondesdu byte code c'està-dire c'est c'est c'est c'est pas ce que je vous montre là peut-être ça donne l'impression que c'est c'est un peu dynamique mais pour aspect j c'est plutôt c'est le byte code
+33:0833 minutes et 8 secondesqui va être inséré dans l'application c'est votre application qui sera changée donc ça veut dire que si vous utilisez
+33:1433 minutes et 14 secondesici round ici donc là cette opération il faut il faut dire voilà j'exécute la méthode alors pour exécuter la méthode
+33:2233 minutes et 22 secondesvous avez besoin de
+33:3833 minutes et 38 secondesalors en fait ici donc je suis en train de mélanger la syntaxe la syntaxe la syntaxe classe et la syntaxe
+33:4633 minutes et 46 secondesaspect j alors en fait dans la syntaxe aspect j comme vous le constatez en fait je n'ai pas j'appelle directement la méthode
+33:5433 minutes et 54 secondesproceed comme ça alors cette méthode proceed c'est elle qui va faire appel à euh c'est-à-dire à l'ASP à la méthode comme vous le constatez maintenant quand
+34:0334 minutes et 3 secondesvous exécutez je vois bien before je voir after maintenant la méthode elle est appelée donc c'est-à-dire ici je ne courcircute pas l'application mais
+34:1134 minutes et 11 secondesj'appelle quand même l'application donc ça c'est la différence en quelque sorte vous voyez donc before euh quand
+34:2034 minutes et 20 secondesvous utilisez before after donc ça veut dire que vous vous êtes en train de d'entourer votre appel à à avec un
+34:2834 minutes et 28 secondestraitement be et un traitement après mais la méthode est quand même appelé toujours on n pas le contrôle sur l'appel de la méthode ciblé mais par
+34:3734 minutes et 37 secondescontre avec round vous avez ici donc vous pouvez faire quelque chose avant vous pouvez décider c'est à vous de décider qu'est-ce que vous voulez
+34:4434 minutes et 44 secondesappeler la méthode la méthode il est appelé il retourne un objet de type Object généralement la
+34:5134 minutes et 51 secondesméthode la méthode proceed il
+34:5934 minutes et 59 secondesretourne il reçoit des paramètres mais en même temps il peut retourner c'est-à-dire la méthode proceed il peut recevoir des paramètres tout dépend de
+35:0735 minutes et 7 secondesla syntaxe de de la méthode mais également euh il il retourne un résultat et ce résultat là la même chose on peut
+35:1535 minutes et 15 secondesle changer on peut modifier le résultat pour le placer peut-être dans un cache on va voir que des exemple d'application mais pour le moment je vous montre juste
+35:2435 minutes et 24 secondesle principe de base et après on va on va regarder un exemple plus pratique est-ce que c'est clair
+35:3935 minutes et 39 secondesoui monsieur alors en fait si la méthode retourne quelque chose c'est la méthode
+35:4635 minutes et 46 secondesretourne un résultat ici au lieu de mettre void euh ben tout simplement vous mettez le type retourner bon par exemple si vous mettez object là il faut laisser
+35:5535 minutes et 55 secondesc'est-à-dire la méthode procde retourne un objet de type Object alors du moment que ici donc j'ai un void euh donc ça veut dire que ma méthode ne retourne
+36:0336 minutes et 3 secondesrien bon ça c'est juste pour le savoir alors bref donc ça c'est le premier test à faire donc ça c'est le un simple
+36:1136 minutes et 11 secondesaspect euh pour euh qui est basé sur aspect g syntaxe alors maintenant je vais créer un deuxème aspect euh mais
+36:2036 minutes et 20 secondesqui cette fois-ci avec la syntaxe classe c'est celle que nous allons beaucoup utiliser parce qu'il faut il faut lui dire bon la syntaxe pour qu' qu qui a
+36:2836 minutes et 28 secondesl'habitude de faire la programmation orientée objet pour se familier avec la syntaxe aspect j c'est quand même parfois un peu
+36:3736 minutes et 37 secondesun peu lourd donc c'est la raison pour laquelle aspect J a par la suite créé une deuxième façon de faire c'est que vous créez un un aspect que je vais
+36:4636 minutes et 46 secondesappeler second aspect cette fois-ci avec la syntaxe classe avec la notation
+36:5536 minutes et 55 secondesaspect comme vous pouvez le constater C aussi c'est ça a l'air quelque chose de familier donc finalement un aspect c'est une classe tout simplement que vous
+37:0337 minutes et 3 secondescréez et dans cet aspect- là vous pouvez créer des méthodes alors par exemple je vais créer une méthode euh euh je vais
+37:1037 minutes et 10 secondescréer donc des points 4 alors un point 4 c'est une méthode par exemple PC1 mais pour que ça soit 1.4 et ben
+37:1937 minutes et 19 secondestout simplement vous vous utilisez l'annotation point4 et quand vous utilisez point 4 vous avez donc c'est une chaîne de
+37:2637 minutes et 26 secondescaractère value et vous spécifierz donc voilà execcution donc ça c'est le la même chose donc on va
+37:3737 minutes et 37 secondesutiliser donc vous avez execcution et on peut utiliser donc voilà comme tout à l'heure étoile donc le package test apppplication.
+37:4937 minutes et 49 secondesmain et cetera bon ça pouvez laisser comme ça comme vous pouvez également écrire directement la syntaxe public si vous visez une méthode particul public
+37:5837 minutes et 58 secondesstatic void main et directement vous vous spécifiez donc la liste des arguments comme ça
+38:0738 minutes et 7 secondesstring qui reçoit là vous C directement la méthode voilà donc en fait au niveau
+38:1638 minutes et 16 secondessyntaxique donc vous voyez ici donc je vais utiliser donc comme tout à l'heure ici la même méthode application au lieu
+38:2338 minutes et 23 secondesde mettre application je peux mettre étoile quelle que soit la la classe ce qui m'intéresse c'est la méthode Main et
+38:3138 minutes et 31 secondesici donc dans la méthode Main il faut pas se tromper des parenthèses parce que là il y a pas mal de de parenthèses ici
+38:3838 minutes et 38 secondesquels que soi les paramètres bon alors ça c'est 1.4 donc vous voyez donc 1.4 c'est tout simplement c'est c'est une
+38:4638 minutes et 46 secondesc'est voilà c'est vous pouvez faire un.4 vous lui donner un nom c'est une méthode et après vous utilisez l'annotation4
+38:5338 minutes et 53 secondesalors après vous utilisez les codes advice alors pour utiliser les codes advice alors comme je disais donc vous
+39:0039 minutespouvez utiliser donc void par exemple je vais l'appeler before ce que je veux exécuter before
+39:1039 minutes et 10 secondesmain et pour justement que ça soit un code advice donc je vais lui associer euh l'annotation
+39:1839 minutes et 18 secondesbefore et dans before vous utiliser donc le voilà le point 4
+39:2539 minutes et 25 secondesPC1 alors il se trouve que ici en fait parce que nous utilisons les de dans lequel il y a le plugin springop qui est
+39:3339 minutes et 33 secondesinstallé mais il se trouve que spring lui il vous donne voilà c'est-à-dire il vous donne un environnement qui compile
+39:4139 minutes et 41 secondesun petit peu C ces syntaxes là mais en même temps c'est très important quand vous appliquez un un plutôt un un point
+39:4939 minutes et 49 secondes4 before ici regard il a un en fait il y a un un symbole qui vous indique que ce
+39:5739 minutes et 57 secondespoint ce point 4 là il il s'applique à une méthode donc et si vous cliquez sur sur ça il vous donne quelle est la
+40:0440 minutes et 4 secondesméthode qui est qui euh on va dire ciblé alors si vous cliquez dessus vous voyez donc il vous dit que vous voyez il vous
+40:1140 minutes et 11 secondesdit que la méthode Main il est sujet d'un aspect d'ailleurs vous voyez ici euh euh voilà un autre indicateur qui
+40:1940 minutes et 19 secondesvous indique comme quoi la méthode Main euh là il est visé par un aspect ça veut dire que euh donc vous pouvez la même chose cliquer sur ça et vous retournez
+40:2840 minutes et 28 secondesvers l'aspect c'est quand même sympathique avec Spring avec c'estd ce plugin de Spring qui vous permet de faire ça alors si vous travaillez
+40:3640 minutes et 36 secondesdanspse la M chose plugin il vous indique ça il vous indique dans votre code les indicateurs comme quoi ici y a
+40:4440 minutes et 44 secondesun aspect qui va qui va y a codeice qui va inser du code alors ici donc je fais
+40:5140 minutes et 51 secondesla même chose donc donc je vais afficher un message ici
+41:0041 minutesalors je vais utiliser donc juste quelques étoiles ça c'est
+41:1241 minutes et 12 secondesbe after alors c'est ici syntaxe classe classe
+41:2641 minutes et 26 secondessyntaxe alors Zakaria c'est quoi ce retard alors donc ici before main
+41:3841 minutes et 38 secondesdonc Zakaria tu m'écris un message pour pour voir pourquoi tu tu es venu tellement en retard ça fait quand même
+41:4641 minutes et 46 secondespresque 1 heure plus d'une heure alors donc voyez donc ici euh ça c'est classe
+41:5541 minutes et 55 secondessyntaxe alors je fais la même chose pour after donc je vais utiliser l'annotation
+42:0542 minutes et 5 secondesafter PC1 la méthode je vais l'appeler after et là c'est
+42:1342 minutes et 13 secondesafter classe syntaxe voyez donc ici j'enregistre alors là j'ai deux aspects j'ai un premier aspect c'est on va dire
+42:2242 minutes et 22 secondesc'est l'aspect euh c'est l'aspect aspect G et j'ai un deuxème aspect qui fait
+42:2942 minutes et 29 secondespresque la même chose c'est-à-dire en utilisant plutôt le classe syntaxe alors plutôt donc je crois que d'une manière
+42:3742 minutes et 37 secondesgénérale on va préférer utiliser donc c'est-à-dire la classe syntaxe avec les annotation parce que généralement c'est
+42:4542 minutes et 45 secondesc'est une habitude pratiquement dans tous les langages de programmation alors maintenant si j'exécute l'application je vais voir qu'en fait il y a deux aspects
+42:5242 minutes et 52 secondesqui vont s'appliquer à la méthode Main et la preuve c'est que dans le résultat je vois bien ici quand j'exécute je vois
+43:0043 minutesmon message from main mais qui est enveloppé par vous avez d'abord before main aspect with class syntax ensuite il
+43:0943 minutes et 9 secondesy a before main aspect j syntax et après j'ai la méthode qui s'exécute et ensuite
+43:1843 minutes et 18 secondesj'ai donc le after et after bon alors ici donc qu est le premier qui voyez donc ici le dans l'ordre euh il se
+43:2743 minutes et 27 secondestrouve que donc ici on est dans cette situation là c'est que nous
+43:3443 minutes et 34 secondesavons de de deux aspects nous avons la JVM nous avons notre application qui est
+43:4443 minutes et 44 secondesdéjà créée voyz donc l'avantage ici donc c'est que nous sommes bien en train de modifier le le comportement de
+43:5143 minutes et 51 secondesl'application sans toucher le code source ça c'est quelque chose d'important alors ici dans donc j'ai first
+43:5943 minutes et 59 secondesaspect alors first aspect ici qu'estce qui va être si vous
+44:0644 minutes et 6 secondesvoulez qui qui va intercepter quce qui va être placé avant l'autre
+44:1244 minutes et 12 secondesc'est-à-dire first before alors comm vous voyez ici donc celui qui est placé avant c'est c'est c'està-dire classe syntaxe
+44:2144 minutes et 21 secondesici second aspect et ça c'est
+44:4644 minutes et 46 secondesaspect donc ici donc j'ai second
+44:5644 minutes et 56 secondesaspect j'ai first
+45:0645 minutes et 6 secondesaspect donc c'est-à-dire dans la méthode Main parce que pour moi c'est ça c'est la méthode Main dans la méthode Main
+45:1445 minutes et 14 secondesc'est ça bon c'est-à-dire comme si le tissort
+45:2245 minutes et 22 secondesd'aspect c'est ça veut dire que avant l'exécution hein de la méthode Main ben ici il va il il va mettre du code avant
+45:3045 minutes et 30 secondesil va mettre du CODES ici donc ça c'est un point un un joint point vous avez un joint point là vous avez un joint point
+45:3945 minutes et 39 secondesbefore after bon ça au niveau du c'est ce qu'il va faire il va injecter des codes donc ça c'est le le premier aspect
+45:4745 minutes et 47 secondesbefore ça c'est le deè aspect là c'est le le premier aspect et ça c'est le deè
+45:5445 minutes et 54 secondesaspect donc ça veut dire que logiquement si on le nous montre s forme de proxy ce qui va se passer c'est ça c'est que le
+46:0046 minutespremier va intercepter l'appel donc ici il va faire before
+46:0846 minutes et 8 secondesensuite il laisse passer l'appel qui va être intercepté encore par le deuxième aspect lui il va faire
+46:1946 minutes et 19 secondesbefore et après la la méthode il est appelée bon là c'est c'est pas recommandé alors ici donc il fait appel
+46:2746 minutes et 27 secondesà la méthode et la méthode va retourner le le le résultat et là je vois euh
+46:3546 minutes et 35 secondesafter qui va retourner le résultat et ici j'ai encore
+46:4446 minutes et 44 secondesafter j'ai le le le résultat donc ce qui explique vous avez ici B euh before
+46:5146 minutes et 51 secondesbefore d'abord ensuite la méthode Main qui s'exécute ensuite il y a after et après vous avez bon après l'ordre d'application des
+47:0047 minutesaspects ça c'est en fait le le tisseur d'aspect généralement quand vous tissez quand vous compilez l'application vous la compilez avec plusieurs aspects
+47:0947 minutes et 9 secondesc'est-à-dire vous lui transmettez dans au moment de la compilation plusieurs aspects et l'ordre c'est en fonction de l'ordre d'appel c'està-dire quand vous
+47:1647 minutes et 16 secondesappelez first je compile la classe avec aspect first aspect ensuite second
+47:2447 minutes et 24 secondesaspect qu'est-ce qu'il fait il prend d'abord le premier aspect le il va le tisser ensuite il prend le deuxième il le tisse donc ça c'est c'est en quelque
+47:3147 minutes et 31 secondessorte c'est ce qu'il va faire donc alors bon en principe si vous spécifiez pas alors le compilateur il va
+47:3947 minutes et 39 secondesutiliser donc l'ordre alphabétique c'est-à-dire il va il va faire ça dans l'ordre alphabétique c'est-à-dire euh en
+47:4847 minutes et 48 secondesprincipe qu'est-ce qu'il va appliquer en premieru donc first
+47:5447 minutes et 54 secondesaspect donc j'ai ici
+48:0248 minutes et 2 secondesl'application j'ai la méthode m ici ici vous avez donc qu'est-ce qu'il
+48:1148 minutes et 11 secondesfait il va d'abord le premier par alphabétique normalement aspect le prier c'est fpect le deè donc ça veut dire il va
+48:2048 minutes et 20 secondesmettre il va mettre avant ça c'est aspect
+48:2848 minutes et 28 secondesfa aspect et après after il met first aspect au début donc là il applique le
+48:3748 minutes et 37 secondespremier c'est ine le du premier et après après par la suite il va injecter Lee du deè mais où estce qu'il va injecter Lee
+48:4648 minutes et 46 secondesdu deè tout simplement il va l'injecter m parce qu'en fait il se trouve que là vous avez ma mais là vous avez du code
+48:5448 minutes et 54 secondesdonc ça veut dire encore il va ici ici vous avez second
+49:0249 minutes et 2 secondesaspect et before MCI
+49:0849 minutes et 8 secondesaspect qui explique ici c as aspect second aspect aspect qui le
+49:1749 minutes et 17 secondespremier qui s'exécute c'est le le aspect
+49:2549 minutes et 25 secondesaspect ensuite second aspect non c'est l'inverse je
+49:3549 minutes et 35 secondescorrige bon je suis juste en train de c'est vrai que il faut dire j'ai pas c'est-à-dire le ce petit détail là donc
+49:4249 minutes et 42 secondesje suis juste en train de d'un petit peu de d'analyser mais j'ai pas lu ça quelque part mais juste dans la logique
+49:5049 minutes et 50 secondesdes chose euh c'est il faut même quand même avoir une réponse claire donc ici donc quand il
+49:5849 minutes et 58 secondesinsère ça donc c'està-dire c'est comme si ce code là first aspect fait partie de de de la méthode Main et après ici il va insérer donc pour lui ça tout ça
+50:0650 minutes et 6 secondesc'est main donc il fait second aspect ici et là il met second aspect donc ce qui explique que second
+50:1550 minutes et 15 secondesaspect s'exécute voilà d'abord donc c'està-dire ça c'est le by
+50:2250 minutes et 22 secondescode donc vous avez before before as
+50:3050 minutes et 30 secondesaspect aspect et after plôt after et
+50:3750 minutes et 37 secondesafter est-ce que c'est clair oui monsieur
+50:4550 minutes et 45 secondes[Musique]
+50:4950 minutes et 49 secondesdonc l'ingénier logiciel c'est ça alors il est en train c'est exactement alors ça c'est est vraiment
+50:5850 minutes et 58 secondesquelque chose que les gens beaucoup ignorent mais c'est vraiment ce qui a changé beaucoup de chos dans l'ingénierie logiciel parce que là je suis en train j'ai le byte code ici de
+51:0551 minutes et 5 secondesmain je suis en train de couper là et j'insère du code du byte code et je suis
+51:1351 minutes et 13 secondesen train ensuite de Coupier là de faire une coupure et j'insère encore du by du code alors c'est bien c donc en
+51:2051 minutes et 20 secondesfait c'est aspect J qui fait ça donc quand vous venez voir aspect j
+51:2751 minutes et 27 secondesdonc c'est un tisseur d'aspect qui permet donc qui permet donc de voilà de faire cette opération et pour faire cela
+51:3651 minutes et 36 secondesdonc vous avez donc deux syntaxes de de manières de faire donc vous avez donc
+51:4251 minutes et 42 secondessoit aspect j syntaxe et classe syntaxe alors si par contre si vous voulez dans la classe syntaxe si vous voulez
+51:4951 minutes et 49 secondesutiliser l'événement à round alors vous allez utiliser donc
+51:5851 minutes et 58 secondesVO donc c'est round par exempleutour de la
+52:0652 minutes et 6 secondesméode la même chose donc ici vous vous
+52:1552 minutes et 15 secondesdites je fais un after mais entre les deux il faut
+52:2252 minutes et 22 secondesexécuter la méthode exécuter la méthode Main parce que là on
+52:3152 minutes et 31 secondesl'a intercepté ici alors pour créer un plutôt un événement de type round on va utiliser donc l'annotation
+52:4052 minutes et 40 secondesround la même chose donc ici on va utiliser PC1 c'està-dire le même point 4 ici toujours point 4 PC1 pour nous c'est
+52:4852 minutes et 48 secondesc'est la méthode Main après on peut Sibler beaucoup de méthodes et cetera donc c'est ça d'ailleurs l'avantage qu'on va voir dans l'exemple alors
+52:5552 minutes et 55 secondesmaintenant contre ici si vous voulez mettre ça P pas faire comme on a fait tout à l'heure proed comme ça ça n'a pas de sens parce
+53:0453 minutes et 4 secondesque ça c'estient objet cette mé est donc ça veut dire que il vaoir la déclarer en tant que attribut de la méthode ici
+53:1253 minutes et 12 secondespourel tout àheure je cherch donc vous allez déclarer proceding joint point en fait vous avez beaucoup
+53:2053 minutes et 20 secondesdeobjet en fait de type que vous pouvez utiliser donc vous avez proc joint point qui permet justement qui contient
+53:2953 minutes et 29 secondesla méthode proceed yez donc proceed donc c'est une méthode que que vous appeler c'est-à-dire là j'appelle la méthode proceed alors si
+53:3753 minutes et 37 secondesvous vous l'ignorez qu'est-ce qui va se passer bon ce qui va se passer c'est que vous allez
+53:4453 minutes et 44 secondesla méod voilà la méthode alors maintenant ce qui ce qui va se passer c'est que le la méthode ne va pas s'exécuter mais regardez bien euh c'est
+53:5353 minutes et 53 secondesun peu il y a quelque chose dans la syntaxe qui qui cloche alors ici after alors qu'est-ce que j'ai ici
+54:0254 minutes et 2 secondesround circular voilà advice je suis en train d'appliquer oui c'est normal parce
+54:0754 minutes et 7 secondesque là dans le dans second aspect je vais
+54:1654 minutes et 16 secondeseuh je vais ici parce que quand il faut faire attention parce que quand vous utiliser before after et
+54:2554 minutes et 25 secondesround vous allez tomber dans ce qu'on appelle un advice circulaire c'est-à-dire quoi c'est-à-dire que il y
+54:3354 minutes et 33 secondesa before qui va appeler round round donc ça vous rentre vous rentrez donc c'est-à-dire il faut faire attention généralement quand vous choisissez donc soit before after pour pouvoir
+54:4254 minutes et 42 secondesenvelopper le le l'appel ou tout simplement vous utilisez un round parce que round généralement il va remplacer les deux c'est-à-dire before et after
+54:5154 minutes et 51 secondesdonc ce qui fait je vais mettre là en commentaire donc cette partie là je vais la mettre en
+55:0055 minutescommentaire alors si vous exécutez donc vous allez voir ici donc en fait on
+55:0755 minutes et 7 secondesintercepte mais comme vous remarquez vous avez ici il y a before after after mais la méthode m ne s'est pas
+55:1655 minutes et 16 secondesexécuté alors ici donc ce que je vais faire c'est que je vais mettre proceed alors quand vous appelez proed vous avez
+55:2355 minutes et 23 secondesbesoin de faire un TR catch obligatoire il faut faire un cash trable donc soit try casche ou bien trow donc vous
+55:3155 minutes et 31 secondesajoutez tout simplement à la méthode ici trowose Trel voilà et on exécute et là vous
+55:4055 minutes et 40 secondesallez avoir le même résultat que tout à l'heure ici voilà ici donc la méthode m
+55:4755 minutes et 47 secondess'exécute bien pas de problème voilà alors ça c'est le c'est le le le
+55:5655 minutes et 56 secondesdébut alors mon avis bon avec ça donc déjà on peut commencer à comprendre c'est-à-dire comment utiliser aspect j dans ces deux syntaxes à savoir donc
+56:0456 minutes et 4 secondesaspect g syntaxe et classe syntaxe c'estd en utilisant les annotations monsieur oui
+56:1556 minutes et 15 secondesoui pourquoi on va le redondance
+56:2356 minutes et 23 secondespourquoi euh dans le console on voit on voit la redondance
+56:2956 minutes et 29 secondesde la répétition de l'affichage ici
+56:3556 minutes et 35 secondesoui alors ça c'est before before main aspect g syntax et before main
+56:4356 minutes et 43 secondeseuh classe syntaxe parce qu'en fait j'applique ici deux aspects voilà le premier aspect parce qu'en fait j'ai deux ASP
+56:5256 minutes et 52 secondesd'accord ça c'est c'estf voyez donc ça c'est aspect syntaxe et ça c'est aspect g syntaxe et l'autre c'est classe
+57:0057 minutessyntaxe donc c'est juste c'est ce que je viens de vous expliquer ici donc vous avez en fait deux aspects
+57:1057 minutes et 10 secondesd'accordou est-ce que c'est clair on peut pas
+57:1957 minutes et 19 secondesdéfinir alors est-ce que vous pouvez pas définir l'ordre que vous voulez alors la compilation vous avez beaucoup de d'aspects euh c'est-à-dire vous
+57:2857 minutes et 28 secondespouvez la compilation spécifier l'ordre des aspects que vous voulez c'est-à-dire
+57:3557 minutes et 35 secondesutiliser parce qu'en fait la syntaxiquement parlant quand vous compilez euh c'est quand vous compilez
+57:4357 minutes et 43 secondeseuh vous utilisez donc la syntaxe B en principe vous
+57:5057 minutes et 50 secondesutilisez c'est c'est en en quelque sorte si vous voulez le faire sur ligne de command c'est plus simple de comprendre parce que le compilateur qu'est-ce qu'il
+57:5857 minutes et 58 secondesfait vous utilisez Java C euh moins Java agent comme ça quelque chose comme ça et
+58:0558 minutes et 5 secondesaprès vous utilisez donc agent et là vous spécifiez donc aspect g tool il faut montrer le chemin aspect j tool euh
+58:1558 minutes et 15 secondestool point j comme ça quelque chose comme ça c'est pas vraiment la syntaxe correcte mais c'est l'idée et après vous
+58:2258 minutes et 22 secondesdites les aspects vous je vais appliquer first first aspect ESP pass et près par la
+58:3158 minutes et 31 secondessuite je pense il a l'option Mo aspect et cetera et après je peux spécifier second
+58:3958 minutes et 39 secondesaspect la syntaxe et cetera donc ça veut dire que en fait l'idée c'est quoi c'est que quand vous compilez vous compilez
+58:4658 minutes et 46 secondesavec l'agent aspect g et quand vous compilez qu'est-ce qu'il fait quand le aspect g quand il va faire le tissage il
+58:5358 minutes et 53 secondesprend cet ordre là d'accord il il va er d'abord celui-là ensuite il va tisser l'autre et cetera
+59:0359 minutes et 3 secondesok oui alors ici donc déveloe une
+59:1059 minutes et 10 secondesapplicationise des aspect ça va être automatiser oui oui mais il parce qu'en
+59:1859 minutes et 18 secondesfait ici donc là je vous montre maintenant il faut comprendre mais quand vous utilisez Maven c'est que vous avez pom XML vous avez un plugins que vous
+59:2659 minutes et 26 secondesallez utiliser le plugin aspect g dans lequel vous pouvez spécifier les choses que vous voulez d'accord c'està-dire dans la la
+59:3559 minutes et 35 secondesla la logique des choses on fait pas ça sur ligne de commande comme ça c'est tout est tout doit être
+59:4459 minutes et 44 secondesautomatisé mais bien sûr il faut comprendre le principe oui
+59:5459 minutes et 54 secondesok voilà alors maintenant donc voilà donc le principe de base alors maintenant on va voir un exemple d'application pour montrer un peu le
+1:00:021 heure et 2 secondesl'intérêt de tout ça alors l'exemple d'application qu'on va créer alors voilà l'exemple
+1:00:091 heure et 9 secondesd'application qu'on va créer alors est-ce que c'est celui-là oui c'est celui-là

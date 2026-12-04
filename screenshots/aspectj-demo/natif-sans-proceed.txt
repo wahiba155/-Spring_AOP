@@ -1,0 +1,3 @@
+﻿Before main from AspectJ syntax
+After main from AspectJ syntax
+

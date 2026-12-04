@@ -1,0 +1,4 @@
+﻿Before main from class syntax
+Message from main Application
+After main from class syntax
+

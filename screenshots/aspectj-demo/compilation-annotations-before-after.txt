@@ -1,0 +1,41 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< org.sid:aspectj-demo >------------------------
+[INFO] Building aspectj-demo 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ aspectj-demo ---
+[INFO] Deleting C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-demo\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ aspectj-demo ---
+[INFO] skip non existing resourceDirectory C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-demo\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ aspectj-demo ---
+[INFO] Not compiling main sources
+[INFO] 
+[INFO] --- aspectj:1.14.0:compile (default) @ aspectj-demo ---
+[INFO] Showing AJC message detail for messages of types: [error, warning, fail]
+[INFO] Join point 'method-execution(void test.Application.main(java.lang.String[]))' in Type 'test.Application' (Application.java:4) advised by before advice from 'aspects.SecondAspect' (SecondAspect.java:15)
+[INFO] Join point 'method-execution(void test.Application.main(java.lang.String[]))' in Type 'test.Application' (Application.java:4) advised by after advice from 'aspects.SecondAspect' (SecondAspect.java:20)
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ aspectj-demo ---
+[INFO] skip non existing resourceDirectory C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-demo\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.8.1:testCompile (default-testCompile) @ aspectj-demo ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ aspectj-demo ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ aspectj-demo ---
+[INFO] Building jar: C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-demo\target\aspectj-demo-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- dependency:3.6.1:copy-dependencies (default) @ aspectj-demo ---
+[INFO] Copying aspectjrt-1.9.6.jar to C:\Users\mouss\Documents\Wahiba\ENSET\enset-aop\aspectj-demo\target\dependency\aspectjrt-1.9.6.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.773 s
+[INFO] Finished at: 2026-12-04T19:07:19+01:00
+[INFO] ------------------------------------------------------------------------

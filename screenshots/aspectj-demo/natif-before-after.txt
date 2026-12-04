@@ -1,0 +1,4 @@
+﻿Before main from AspectJ syntax
+Message from main Application
+After main from AspectJ syntax
+

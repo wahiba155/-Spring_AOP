@@ -1,0 +1,3 @@
+﻿Before main from class syntax
+After main from class syntax
+
